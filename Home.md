@@ -1,6 +1,6 @@
 Welcome to the astro-coffee wiki!
 
-Time: Monday 4PM
+Time: Monday 4PM:blush:
 
 - prepare in 30min
 - present in 15min
