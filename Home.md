@@ -1,5 +1,7 @@
 Welcome to the astro-coffee wiki!
 
-no slides
-prepare in 30min
-present in 15min
+Time: Monday 4PM
+
+- prepare in 30min
+- present in 15min
+- no slides
