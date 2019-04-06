@@ -7,8 +7,3 @@ Apl 8
 |Zhaozhou | Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters | https://arxiv.org/abs/1903.08813 |
 |Junde Chen | A galaxy's accretion history unveiled from its integrated spectrum | https://arxiv.org/abs/1903.11089 |
 |Xiaokai Chen | On the Assembly Bias of Cool Core Clusters Traced by Hα Nebulae | https://arxiv.org/abs/1903.05092 |
-|user | title | arxiv_link |
-
-
-Week2
------
