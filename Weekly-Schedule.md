@@ -9,3 +9,11 @@ Apl 8
 |Xiaokai Chen | On the Assembly Bias of Cool Core Clusters Traced by Hα Nebulae | https://arxiv.org/abs/1903.05092 |
 |Ying Zu | Beyond BAO: improving cosmological constraints from BOSS with measurement of the void-galaxy cross-correlation | https://arxiv.org/abs/1904.01030 |
 |Yuanye | Galaxy And Mass Assembly (GAMA): Timescales for galaxies crossing the green valley | [1903.07675](https://arxiv.org/abs/1903.07675) |
+
+Week2
+-----
+Apl 15
+
+| user | title | arxiv |
+| --- | --- | ---|
+| user | title | arxiv |
