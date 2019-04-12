@@ -17,3 +17,4 @@ Apl 15
 | user | title | arxiv |
 | --- | --- | ---|
 | Zhaozhou | Measuring the dark matter velocity anisotropy to the cluster edge | [1904.04260](https://arxiv.org/abs/1904.04260) |
+| Haojie | Halo Spin from Primordial Inner Motions | [1904.03201](https://arxiv.org/abs/1904.03201)|
