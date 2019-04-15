@@ -1,6 +1,6 @@
 Week1
 -----
-Apl 8
+Apl 8, 2019
 
 | user | title | arxiv |
 | --- | --- | ---|
@@ -12,7 +12,7 @@ Apl 8
 
 Week2
 -----
-Apl 15
+Apl 15, 2019
 
 | user | title | arxiv |
 | --- | --- | ---|
