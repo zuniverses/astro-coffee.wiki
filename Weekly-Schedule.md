@@ -8,7 +8,7 @@ Apl 15, 2019
 | Haojie | Halo Spin from Primordial Inner Motions | [1904.03201](https://arxiv.org/abs/1904.03201)|
 | Junde | A Characteristic Mass Scale in the Mass-Metallicity Relation of Galaxies | [1904.02721](https://arxiv.org/abs/1904.02721)|
 | Yihe | Characterizing the local relation between star formation rate and gas-phase metallicity in MaNGA spiral galaxies | [1904.03930](https://arxiv.org/abs/1904.03930)|
-| Ying | Feedback from supermassive black holes transforms centrals into passive galaxies by ejecting circumgalactic gas | http://arxiv.org/abs/1904.05904 | 
+| Ying | Feedback from supermassive black holes transforms centrals into passive galaxies by ejecting circumgalactic gas | [1904.05904](http://arxiv.org/abs/1904.05904) | 
 
 
 Week1
