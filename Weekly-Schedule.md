@@ -1,23 +1,24 @@
-Week1
------
-Apl 8, 2019
-
-| user | title | arxiv |
-| --- | --- | ---|
-|Zhaozhou | Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters | https://arxiv.org/abs/1903.08813 |
-|Junde Chen | A galaxy's accretion history unveiled from its integrated spectrum | https://arxiv.org/abs/1903.11089 |
-|Xiaokai Chen | On the Assembly Bias of Cool Core Clusters Traced by Hα Nebulae | https://arxiv.org/abs/1903.05092 |
-|Ying Zu | Beyond BAO: improving cosmological constraints from BOSS with measurement of the void-galaxy cross-correlation | https://arxiv.org/abs/1904.01030 |
-|Yuanye | Galaxy And Mass Assembly (GAMA): Timescales for galaxies crossing the green valley | [1903.07675](https://arxiv.org/abs/1903.07675) |
-
 Week2
 -----
 Apl 15, 2019
 
-| user | title | arxiv |
+| speaker | title | arxiv link |
 | --- | --- | ---|
 | Zhaozhou | Measuring the dark matter velocity anisotropy to the cluster edge | [1904.04260](https://arxiv.org/abs/1904.04260) |
 | Haojie | Halo Spin from Primordial Inner Motions | [1904.03201](https://arxiv.org/abs/1904.03201)|
 | Junde | A Characteristic Mass Scale in the Mass-Metallicity Relation of Galaxies | [1904.02721](https://arxiv.org/abs/1904.02721)|
 | Yihe | Characterizing the local relation between star formation rate and gas-phase metallicity in MaNGA spiral galaxies | [1904.03930](https://arxiv.org/abs/1904.03930)|
 | Ying | Feedback from supermassive black holes transforms centrals into passive galaxies by ejecting circumgalactic gas | http://arxiv.org/abs/1904.05904 | 
+
+
+Week1
+-----
+Apl 8, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+|Zhaozhou | Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters | https://arxiv.org/abs/1903.08813 |
+|Junde Chen | A galaxy's accretion history unveiled from its integrated spectrum | https://arxiv.org/abs/1903.11089 |
+|Xiaokai Chen | On the Assembly Bias of Cool Core Clusters Traced by Hα Nebulae | https://arxiv.org/abs/1903.05092 |
+|Ying Zu | Beyond BAO: improving cosmological constraints from BOSS with measurement of the void-galaxy cross-correlation | https://arxiv.org/abs/1904.01030 |
+|Yuanye | Galaxy And Mass Assembly (GAMA): Timescales for galaxies crossing the green valley | [1903.07675](https://arxiv.org/abs/1903.07675) |
