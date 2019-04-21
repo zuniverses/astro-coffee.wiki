@@ -5,7 +5,7 @@ Apl 22, 2019
 | speaker | title | arxiv link |
 | --- | --- | ---|
 | Zhaozhou | The mass-richness relation of optically-selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data | [1904.07524](https://arxiv.org/abs/1904.07524) |
-
+| Xiaokai  | Imprints of Mass Accretion History on the Shape of the Intracluster Medium and the TX−M Relation | [1903.08662](https://arxiv.org/pdf/1903.08662.pdf) |
 
 
 Week2
