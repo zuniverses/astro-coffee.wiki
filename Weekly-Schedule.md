@@ -1,3 +1,13 @@
+Week3
+-----
+Apl 22, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Zhaozhou | The mass-richness relation of optically-selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data | [1904.07524](https://arxiv.org/abs/1904.07524) |
+
+
+
 Week2
 -----
 Apl 15, 2019
