@@ -8,6 +8,7 @@ Apl 22, 2019
 | Xiaokai  | Imprints of Mass Accretion History on the Shape of the Intracluster Medium and the TX−M Relation | [1903.08662](https://arxiv.org/pdf/1903.08662.pdf) |
 | Haojie | Origin of the Golden Mass of Galaxies and Black Holes | [1904.08431](https://arxiv.org/abs/1904.08431) |
 | Yuanye | Investigating the Stellar Mass Growth Histories of Satellite Galaxies as a Function of Infall Time using Phase-Space | [1904.07340](https://arxiv.org/abs/1904.07340) |
+| FuXiaokun | Non-parametric Star Formation History Reconstruction with Gaussian Processes I: Counting Major Episodes of Star Formation | [1901.02877](https://arxiv.org/abs/1901.02877) |
 
 Week2
 -----
