@@ -1,3 +1,12 @@
+Week4
+-----
+Apl 29, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Zhaozhou | Estimating redshift distributions using Hierarchical Logistic Gaussian processes | [1904.09988](https://arxiv.org/abs/1904.09988) |
+
+
 Week3
 -----
 Apl 22, 2019
