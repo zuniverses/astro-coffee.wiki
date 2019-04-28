@@ -29,8 +29,8 @@ Apl 8, 2019
 
 | speaker | title | arxiv link |
 | --- | --- | ---|
-|Zhaozhou | Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters | https://arxiv.org/abs/1903.08813 |
-|Junde Chen | A galaxy's accretion history unveiled from its integrated spectrum | https://arxiv.org/abs/1903.11089 |
-|Xiaokai Chen | On the Assembly Bias of Cool Core Clusters Traced by Hα Nebulae | https://arxiv.org/abs/1903.05092 |
-|Ying Zu | Beyond BAO: improving cosmological constraints from BOSS with measurement of the void-galaxy cross-correlation | https://arxiv.org/abs/1904.01030 |
+|Zhaozhou | Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters | [1903.08813](https://arxiv.org/abs/1903.08813) |
+|Junde Chen | A galaxy's accretion history unveiled from its integrated spectrum | [1903.11089](https://arxiv.org/abs/1903.11089) |
+|Xiaokai Chen | On the Assembly Bias of Cool Core Clusters Traced by Hα Nebulae | [1903.05092](https://arxiv.org/abs/1903.05092) |
+|Ying Zu | Beyond BAO: improving cosmological constraints from BOSS with measurement of the void-galaxy cross-correlation | [1904.01030](https://arxiv.org/abs/1904.01030) |
 |Yuanye | Galaxy And Mass Assembly (GAMA): Timescales for galaxies crossing the green valley | [1903.07675](https://arxiv.org/abs/1903.07675) |
