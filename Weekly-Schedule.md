@@ -4,7 +4,8 @@ Apl 29, 2019
 
 | speaker | title | arxiv link |
 | --- | --- | ---|
-| Zhaozhou | Estimating redshift distributions using Hierarchical Logistic Gaussian processes | [1904.09988](https://arxiv.org/abs/1904.09988) |
+| Ying | Large Magellanic Cloud Cepheid Standards Provide a 1% Foundation for the Determination of the Hubble Constant and Stronger Evidence for Physics Beyond LambdaCDM | [1903.07603](https://arxiv.org/abs/1903.07603) |
+| Zhaozhou | Estimating redshift distributions using Hierarchical Logistic Gaussian processes (not presented) | [1904.09988](https://arxiv.org/abs/1904.09988) |
 
 
 Week3
