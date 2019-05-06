@@ -6,6 +6,8 @@ May 6, 2019
 | --- | --- | ---|
 | Zhaozhou | A profile in FIRE: resolving the radial distributions of satellite galaxies in the Local Group with simulations | [1904.11508](https://arxiv.org/abs/1904.11508) |
 | Xiaokai  | Constraints on the redshift evolution of astrophysical feedback with Sunyaev-Zel’dovich effectcross-correlations | [1904.13347](https://arxiv.org/pdf/1904.13347.pdf) |
+| YuanYe  | Morphology and star formation in IllustrisTNG:the buildup of spheroids and discs | [1904.12860](https://arxiv.org/abs/1904.12860) |
+
 
 
 Week4
