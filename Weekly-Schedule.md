@@ -1,3 +1,12 @@
+Week6
+-----
+May 13, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Zhaozhou | MIND THE GAP: The Too Big To Fail Problem Resolved | [1904.10471](https://arxiv.org/pdf/1904.10471) |
+
+
 Week5
 -----
 May 6, 2019
