@@ -5,7 +5,6 @@ May 13, 2019
 | speaker | title | arxiv link |
 | --- | --- | ---|
 | Zhaozhou | MIND THE GAP: The Too Big To Fail Problem Resolved | [1904.10471](https://arxiv.org/pdf/1904.10471) |
-| --- | --- | ---|
 | Junde | Galaxy And Mass Assembly (GAMA): The connection between metals, specific-SFR, and HI gas in galaxies: the Z-SSFR relation | [1304.3889](https://arxiv.org/abs/1304.3889) |
 
 
