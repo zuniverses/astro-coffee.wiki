@@ -1,3 +1,13 @@
+Week7 
+-----
+May 20, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Zhaozhou | Origins of scaling relations of globular cluster systems | [1905.05199](https://arxiv.org/pdf/1905.05199) |
+
+
+
 Week6
 -----
 May 13, 2019
