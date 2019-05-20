@@ -6,6 +6,7 @@ May 20, 2019
 | --- | --- | ---|
 | Zhaozhou | Origins of scaling relations of globular cluster systems | [1905.05199](https://arxiv.org/pdf/1905.05199) |
 | Xiaokai | Impact of the mean pressure profile of galaxy clusters on the cosmological constraints from the Plank tSZ power spectrum | [1905.05129](https://arxiv.org/pdf/1905.05129.pdf) |
+| Haojie | Modelling the tightest relation between galaxy properties and dark matter halo properties from hydrodynamical simulations of galaxy formation | [1905.01612](https://arxiv.org/pdf/1905.01612.pdf) |
 
 
 Week6
