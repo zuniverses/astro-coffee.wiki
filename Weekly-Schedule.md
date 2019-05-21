@@ -1,3 +1,11 @@
+Week8 
+-----
+May 27, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Haojie | Testing halo assembly bias using galaxy clusters | [1905.07557](https://arxiv.org/pdf/1905.07557.pdf) |
+
 Week7 
 -----
 May 20, 2019
