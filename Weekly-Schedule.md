@@ -6,6 +6,7 @@ May 27, 2019
 | --- | --- | ---|
 | Haojie | Testing halo assembly bias using galaxy clusters | [1905.07557](https://arxiv.org/pdf/1905.07557.pdf) |
 | Haojie | Probing Galaxy Assembly Bias in BOSS Galaxies Using Void Probabilities | [1905.07024](https://arxiv.org/pdf/1905.07024.pdf) |
+| Haojie | How Do Galaxies trace a large scale structure?: A case study around a massive protocluster at z=3.13 | [1905.06337](https://arxiv.org/pdf/1905.06337.pdf) |
 
 Week7 
 -----
