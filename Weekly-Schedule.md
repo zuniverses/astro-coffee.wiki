@@ -4,11 +4,9 @@ May 27, 2019
 
 | speaker | title | arxiv link |
 | --- | --- | ---|
-| Haojie | Testing halo assembly bias using galaxy clusters | [1905.07557](https://arxiv.org/pdf/1905.07557.pdf) |
-| Haojie | Probing Galaxy Assembly Bias in BOSS Galaxies Using Void Probabilities | [1905.07024](https://arxiv.org/pdf/1905.07024.pdf) |
-| Haojie | How Do Galaxies trace a large scale structure?: A case study around a massive protocluster at z=3.13 | [1905.06337](https://arxiv.org/pdf/1905.06337.pdf) |
-| Haojie | Revealing the galaxy-halo connection in IllustrisTNG | [1905.08799](https://arxiv.org/pdf/1905.08799.pdf) |
 | Haojie | Physical Correlations of the Scatter between Galaxy Mass, Stellar Content, and Halo Mass | [1905.09353](https://arxiv.org/pdf/1905.09353.pdf) |
+| Haojie | Probing Galaxy Assembly Bias in BOSS Galaxies Using Void Probabilities | [1905.07024](https://arxiv.org/pdf/1905.07024.pdf) |
+
 
 Week7 
 -----
