@@ -4,8 +4,8 @@ May 27, 2019
 
 | speaker | title | arxiv link |
 | --- | --- | ---|
-| Haojie | Physical Correlations of the Scatter between Galaxy Mass, Stellar Content, and Halo Mass | [1905.09353](https://arxiv.org/pdf/1905.09353.pdf) |
 | Haojie | Probing Galaxy Assembly Bias in BOSS Galaxies Using Void Probabilities | [1905.07024](https://arxiv.org/pdf/1905.07024.pdf) |
+| Zhaozhou | Physical Correlations of the Scatter between Galaxy Mass, Stellar Content, and Halo Mass | [1905.09353](https://arxiv.org/pdf/1905.09353.pdf) |
 
 
 Week7 
