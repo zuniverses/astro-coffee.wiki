@@ -6,7 +6,7 @@ May 27, 2019
 | --- | --- | ---|
 | Haojie | Probing Galaxy Assembly Bias in BOSS Galaxies Using Void Probabilities | [1905.07024](https://arxiv.org/pdf/1905.07024.pdf) |
 | Zhaozhou | Physical Correlations of the Scatter between Galaxy Mass, Stellar Content, and Halo Mass | [1905.09353](https://arxiv.org/pdf/1905.09353.pdf) |
-
+| Xiaokai | Ultimate age-dating method for galaxy groups; clues fromthe Millennium Simulations | [1405.3962](https://arxiv.org/pdf/1405.3962.pdf) |
 
 Week7 
 -----
