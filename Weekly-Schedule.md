@@ -1,3 +1,11 @@
+Week9 
+-----
+June 4, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Xiaokai | The Evolution of Brightest Cluster Galaxies in the Nearby Universe I: Colours and Stellar Masses from the Sloan Digital Sky Survey and Wide Infrared Survey Explorer | [1905.12117](https://arxiv.org/pdf/1905.12117.pdf) |
+
 Week8 
 -----
 May 27, 2019
