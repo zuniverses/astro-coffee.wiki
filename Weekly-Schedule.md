@@ -4,6 +4,7 @@ June 4, 2019
 
 | speaker | title | arxiv link |
 | --- | --- | ---|
+| Junde | How to add massive neutrinos to your ΛCDM simulation - extending cosmology rescaling algorithms | [1905.08696](https://arxiv.org/abs/1905.08696) |
 | Haojie | Revealing the galaxy-halo connection in IllustrisTNG | [1905.08799](https://arxiv.org/pdf/1905.08799.pdf) |
 | Xiaokai | The Evolution of Brightest Cluster Galaxies in the Nearby Universe I: Colours and Stellar Masses from the Sloan Digital Sky Survey and Wide Infrared Survey Explorer | [1905.12117](https://arxiv.org/pdf/1905.12117.pdf) |
 
