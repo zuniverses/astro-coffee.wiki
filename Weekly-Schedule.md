@@ -1,3 +1,12 @@
+Week11
+-----
+June 17, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Haojie | Extensions to the halo occupation distribution model for more accurate clustering predictions | [1906.04298](https://arxiv.org/pdf/1906.04298.pdf) |
+
+
 Week9 
 -----
 June 4, 2019
