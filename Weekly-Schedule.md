@@ -5,7 +5,7 @@ June 17, 2019
 | speaker | title | arxiv link |
 | --- | --- | ---|
 | Haojie | Extensions to the halo occupation distribution model for more accurate clustering predictions | [1906.04298](https://arxiv.org/pdf/1906.04298.pdf) |
-
+| Zhaozhou | Euclid preparation III. Galaxy cluster detection in the wide photometric survey, performance and algorithm selection | [1906.04707](https://arxiv.org/pdf/1906.04707) |
 
 Week9 
 -----
