@@ -1,3 +1,12 @@
+Week12
+-----
+June 24, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Haojie | Tests of Acoustic Scale Shifts in Halo-based Mock Galaxy Catalogues | [1906.04262](https://arxiv.org/pdf/1906.04262.pdf) |
+
+
 Week11
 -----
 June 17, 2019
