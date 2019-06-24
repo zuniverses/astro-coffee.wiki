@@ -5,7 +5,9 @@ June 24, 2019
 | speaker | title | arxiv link |
 | --- | --- | ---|
 | Zhaozhou | Cluster Cosmology with the Velocity Distribution Function of the HeCS-SZ Sample | [1906.07729](https://arxiv.org/pdf/1906.07729.pdf)|
+| | Insights into formation scenarios of massive Early-Type galaxies from spatially resolved stellar population analysis in CALIFA | [1906.02209](https://arxiv.org/pdf/1906.02209)|
 | Haojie | An interpretable machine learning framework for dark matter halo formation | [1906.06339](https://arxiv.org/pdf/1906.06339.pdf)|
+| Andrés | Cosmology with Stacked Cluster Weak Lensing and Cluster-Galaxy Cross-Correlations | [1906.06499](https://arxiv.org/abs/1906.06499)|
 
 
 Week11
