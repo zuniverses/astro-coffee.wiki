@@ -4,7 +4,8 @@ June 24, 2019
 
 | speaker | title | arxiv link |
 | --- | --- | ---|
-| Haojie | Tests of Acoustic Scale Shifts in Halo-based Mock Galaxy Catalogues | [1906.04262](https://arxiv.org/pdf/1906.04262.pdf) |
+| Zhaozhou | Cluster Cosmology with the Velocity Distribution Function of the HeCS-SZ Sample | [1906.07729]| (https://arxiv.org/pdf/1906.07729.pdf)|
+| Haojie | An interpretable machine learning framework for dark matter halo formation | [1906.06339](https://arxiv.org/pdf/1906.06339.pdf)|
 
 
 Week11
