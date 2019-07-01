@@ -4,7 +4,7 @@ July 1, 2019
 | speaker | title | arxiv link |
 | --- | --- | ---|
 | Yuanye | The Iκεα model of feedback-regulated galaxy formation | [1906.10135](https://arxiv.org/pdf/1906.10135.pdf)|
-
+| Junde | Observational evidence for bar formation in disk galaxies via cluster-cluster interaction | [1906.10585](https://arxiv.org/pdf/1906.10585.pdf)|
 
 Week12
 -----
