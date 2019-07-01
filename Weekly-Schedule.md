@@ -1,3 +1,11 @@
+Week13
+July 1, 2019
+
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Yuanye | The Iκεα model of feedback-regulated galaxy formation | [1906.10135](https://arxiv.org/pdf/1906.10135.pdf)|
+
+
 Week12
 -----
 June 24, 2019
