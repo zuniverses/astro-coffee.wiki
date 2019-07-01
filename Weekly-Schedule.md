@@ -5,6 +5,7 @@ July 1, 2019
 | --- | --- | ---|
 | Yuanye | The Iκεα model of feedback-regulated galaxy formation | [1906.10135](https://arxiv.org/pdf/1906.10135.pdf)|
 | Junde | Observational evidence for bar formation in disk galaxies via cluster-cluster interaction | [1906.10585](https://arxiv.org/pdf/1906.10585.pdf)|
+| Zhaozhou | Deep-CEE I: Fishing for Galaxy Clusters with Deep Neural Nets|  [1906.08784](http://arxiv.org/pdf/1906.08784)|
 
 Week12
 -----
