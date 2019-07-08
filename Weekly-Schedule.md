@@ -1,8 +1,11 @@
 Week14
 -----
+July 8, 2019
+
 | speaker | title | arxiv link |
 | --- | --- | ---|
 | Xiaokai | Anisotropic halo assembly bias and redshift-space distortions | [1906.11823](https://arxiv.org/pdf/1906.11823.pdf)|
+| Zhaozhou | Detection of anti-correlation of hot and cold baryons in galaxy clusters | [1907.02502](https://arxiv.org/pdf/1907.02502)|
 
 Week13
 -----
