@@ -1,3 +1,9 @@
+Week14
+-----
+| speaker | title | arxiv link |
+| --- | --- | ---|
+| Xiaokai | Anisotropic halo assembly bias and redshift-space distortions | [1906.11823](https://arxiv.org/pdf/1906.11823.pdf)|
+
 Week13
 -----
 July 1, 2019
