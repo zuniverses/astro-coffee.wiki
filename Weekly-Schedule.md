@@ -7,6 +7,8 @@ July 8, 2019
 | Xiaokai | Anisotropic halo assembly bias and redshift-space distortions | [1906.11823](https://arxiv.org/pdf/1906.11823.pdf)|
 | Zhaozhou | Detection of anti-correlation of hot and cold baryons in galaxy clusters | [1907.02502](https://arxiv.org/pdf/1907.02502)|
 | | LoCuSS: Scaling relations between galaxy cluster mass, gas, and stellar content | [1901.11276](https://arxiv.org/pdf/1901.11276)|
+| Yaru | Constraining neutrino mass and dark energy with peculiar velocities and lensing dispersions of Type Ia supernovae | [1907.02328](https://arxiv.org/abs/1907.02328)|
+
 
 Week13
 -----
