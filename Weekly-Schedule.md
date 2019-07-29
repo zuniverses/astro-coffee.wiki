@@ -1,8 +1,8 @@
 Week15
 -----
 July 29, 2019
-| speaker | title | arxiv link |
-| --- | --- | ---|
+| speaker | arxiv link |
+| --- | ---|
 | Ying | [Lensing is Low: Cosmology, Galaxy Formation, or New Physics?](https://arxiv.org/abs/1611.08606)|
 | Ying | [Cosmology with galaxy-galaxy lensing on non-perturbative scales: Emulation method and application to BOSS LOWZ](https://arxiv.org/abs/1907.06293)|
 | Ying | [Can Assembly Bias Explain the Lensing Amplitude of the BOSS CMASS Sample in a Planck Cosmology?
