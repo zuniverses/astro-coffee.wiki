@@ -1,3 +1,13 @@
+WeekXX
+-----
+Oct. 22, 2019
+
+| speaker | arxiv link |
+| --- | ---|
+| Haojie | [Multi-tracer extension of the halo model: probing quenching and conformity in eBOSS](https://arxiv.org/pdf/1910.05095.pdf)|
+
+
+
 Week15
 -----
 July 29, 2019
