@@ -4,8 +4,9 @@ Nov. 11, 2019 -- DOA 502
 | Coordinator | Jesse |
 
 | speaker | arxiv link |
-| --- | ---|
+| Jesse | https://arxiv.org/abs/1911.02032 |
 
+| Ying | |
 
 Nov. 12, 2019 -- DOA 508
 | Coordinator | Haojie |
