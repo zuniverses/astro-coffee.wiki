@@ -5,9 +5,7 @@ Nov. 11, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-
 | Jesse | [Title](https://arxiv.org/abs/1911.02032) |
-
 | Ying | [Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/abs/1911.02087)|
 
 Nov. 12, 2019 -- DOA 508
