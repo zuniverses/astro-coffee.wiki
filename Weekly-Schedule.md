@@ -1,15 +1,17 @@
 Week1
 -----
 Nov. 11, 2019 -- DOA 502
-| Coordinator | Jesse |
 
+| Coordinator | Jesse |
+| --- | ---|
 | speaker | arxiv link |
 
-| Jesse | https://arxiv.org/abs/1911.02032 |
+| Jesse | [Title](https://arxiv.org/abs/1911.02032) |
 
-| Ying | |
+| Ying | [Planck evidence for a closed Universe and a possible crisis for cosmology](https://arxiv.org/abs/1911.02087)|
 
 Nov. 12, 2019 -- DOA 508
+
 | Coordinator | Haojie |
 
 | speaker | arxiv link |
