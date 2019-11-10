@@ -1,3 +1,27 @@
+Week1
+-----
+Nov. 11, 2019 -- DOA 502
+| Coordinator | Jesse |
+
+| speaker | arxiv link |
+| --- | ---|
+
+
+Nov. 12, 2019 -- DOA 508
+| Coordinator | Haojie |
+
+| speaker | arxiv link |
+| --- | ---|
+
+Nov. 15, 2019 -- DOA 502
+| Coordinator | |
+
+| speaker | arxiv link |
+| --- | ---|
+
+
+
+
 WeekXX
 -----
 Oct. 22, 2019
