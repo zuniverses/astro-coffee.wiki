@@ -13,6 +13,7 @@ Nov. 12, 2019 -- DOA 508
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
+| Haojie | [Limitations to the “basic” HOD model and beyond](https://arxiv.org/abs/1911.02610)|
 
 
 Nov. 15, 2019 -- DOA 502
