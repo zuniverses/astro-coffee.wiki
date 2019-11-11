@@ -14,6 +14,7 @@ Nov. 12, 2019 -- DOA 508
 | --- | ---|
 | speaker | arxiv link |
 | Haojie | [Limitations to the “basic” HOD model and beyond](https://arxiv.org/abs/1911.02610)|
+| Zhaozhou | [The impact of the dynamical state of galaxy groups on the stellar populations of central galaxies](https://arxiv.org/pdf/1911.02976)|
 
 
 Nov. 15, 2019 -- DOA 502
