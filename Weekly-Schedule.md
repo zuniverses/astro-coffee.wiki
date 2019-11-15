@@ -19,9 +19,11 @@ Nov. 12, 2019 -- DOA 508
 
 Nov. 15, 2019 -- DOA 502
 
-| Coordinator | |
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
+| Ji | [Separating the Intrinsic Alignment Signal and the Lensing Signal using Self-Calibration in Photo-z Surveys with KiDS450 and KV450 Data](https://arxiv.org/abs/1911.01582)|
+| Jesse | [Probing the galaxy-halo connection with total satellite luminosity ](https://arxiv.org/abs/1911.04507)|
 
 
 
