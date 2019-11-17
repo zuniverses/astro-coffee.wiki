@@ -31,7 +31,7 @@ Nov. 18, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Xiaokai | [he dust effects on galaxy scaling relations](https://arxiv.org/pdf/1911.05575.pdf)|
+| Xiaokai | [The dust effects on galaxy scaling relations](https://arxiv.org/pdf/1911.05575.pdf)|
 
 WeekXX
 -----
