@@ -26,7 +26,12 @@ Nov. 15, 2019 -- DOA 502
 | Jesse | [Probing the galaxy-halo connection with total satellite luminosity ](https://arxiv.org/abs/1911.04507)|
 
 
+Nov. 18, 2019 -- DOA 502
 
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Xiaokai | [he dust effects on galaxy scaling relations](https://arxiv.org/pdf/1911.05575.pdf)|
 
 WeekXX
 -----
