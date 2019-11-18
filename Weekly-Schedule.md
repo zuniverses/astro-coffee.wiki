@@ -1,3 +1,33 @@
+Week17
+-----
+Nov. 18, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Xiaokai | [The dust effects on galaxy scaling relations](https://arxiv.org/pdf/1911.05575.pdf)|
+| Hai | [Over-constrained Gravitational Lens Models and the Hubble Constant](https://arxiv.org/pdf/1911.05083.pdf) |
+
+Nov. 19, 2019 -- DOA 508
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| | |
+| | |
+
+
+Nov. 22, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| | |
+| | |
+
+
+
+
 Week16
 -----
 Nov. 11, 2019 -- DOA 502
