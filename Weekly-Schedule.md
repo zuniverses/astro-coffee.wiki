@@ -32,6 +32,8 @@ Nov. 18, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Xiaokai | [The dust effects on galaxy scaling relations](https://arxiv.org/pdf/1911.05575.pdf)|
+| Hai | [Over-constrained Gravitational Lens Models and the Hubble Constant](https://arxiv.org/pdf/1911.05083.pdf) |
+
 
 WeekXX
 -----
