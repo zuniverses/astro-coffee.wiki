@@ -22,7 +22,7 @@ Nov. 22, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| | |
+| Yaru | [The Normalization and Slope of the Dark Matter (Sub-)Halo Mass Function on Sub-Galactic Scales](https://arxiv.org/abs/1911.04579) |
 | | |
 
 
