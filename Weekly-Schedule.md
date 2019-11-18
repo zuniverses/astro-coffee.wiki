@@ -13,7 +13,7 @@ Nov. 19, 2019 -- DOA 508
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| | |
+| Haojie |[Towards a deeper understanding of the physics driving galaxy quenching – inferring trends in the gas content via extinction](https://arxiv.org/pdf/1911.06693.pdf) |
 | | |
 
 
