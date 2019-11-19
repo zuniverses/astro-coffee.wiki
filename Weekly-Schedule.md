@@ -14,7 +14,7 @@ Nov. 19, 2019 -- DOA 508
 | --- | ---|
 | speaker | arxiv link |
 | Haojie |[Towards a deeper understanding of the physics driving galaxy quenching – inferring trends in the gas content via extinction](https://arxiv.org/pdf/1911.06693.pdf) |
-| Qi'an | [Semita: a novel cosmological filament finding algorithm] (https://arxiv.org/abs/1911.06768)|
+| Qi'an | [Semita: a novel cosmological filament finding algorithm](https://arxiv.org/abs/1911.06768) |
 
 
 Nov. 22, 2019 -- DOA 502
