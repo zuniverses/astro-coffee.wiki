@@ -19,11 +19,11 @@ Nov. 19, 2019 -- DOA 508
 
 Nov. 22, 2019 -- DOA 502
 
-| Coordinator | Jesse |
+| Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
 | Yaru | [The Normalization and Slope of the Dark Matter (Sub-)Halo Mass Function on Sub-Galactic Scales](https://arxiv.org/abs/1911.04579) |
-| | |
+| Jesse | [The Growth of Brightest Cluster Galaxies and Intracluster Light Over the Past Ten Billion Years](https://arxiv.org/abs/1911.07911)|
 
 
 
