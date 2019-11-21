@@ -1,3 +1,32 @@
+Week18
+-----
+Nov. 25, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | [The Growth of Brightest Cluster Galaxies and Intracluster Light Over the Past Ten Billion Years](https://arxiv.org/abs/1911.07911)|
+|  |  |
+
+Nov. 28, 2019 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  | |
+| |  |
+
+
+Nov. 29, 2019 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| |  |
+| | |
+
+
+
 Week17
 -----
 Nov. 18, 2019 -- DOA 502
@@ -23,9 +52,7 @@ Nov. 22, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Yaru | [The Normalization and Slope of the Dark Matter (Sub-)Halo Mass Function on Sub-Galactic Scales](https://arxiv.org/abs/1911.04579) |
-| Jesse | [The Growth of Brightest Cluster Galaxies and Intracluster Light Over the Past Ten Billion Years](https://arxiv.org/abs/1911.07911)|
-| Yuanye | [A Catalog of AGN Host Galaxies Observed with HST/ACS: Correlations between Star Formation and AGN Activity](https://arxiv.org/abs/1911.07864)|
-
+| Yuanye | [A Catalog of AGN Host Galaxies Observed with HST/ACS: Correlations between Star Formation and AGN Activity](https://arxic.org/abs/1911.07864) |
 
 
 
