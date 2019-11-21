@@ -52,7 +52,7 @@ Nov. 22, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Yaru | [The Normalization and Slope of the Dark Matter (Sub-)Halo Mass Function on Sub-Galactic Scales](https://arxiv.org/abs/1911.04579) |
-| Yuanye | [A Catalog of AGN Host Galaxies Observed with HST/ACS: Correlations between Star Formation and AGN Activity](https://arxic.org/abs/1911.07864) |
+| Yuanye | [A Catalog of AGN Host Galaxies Observed with HST/ACS: Correlations between Star Formation and AGN Activity](https://arxiv.org/abs/1911.07864) |
 
 
 
