@@ -6,7 +6,7 @@ Nov. 25, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Jesse | [The Growth of Brightest Cluster Galaxies and Intracluster Light Over the Past Ten Billion Years](https://arxiv.org/abs/1911.07911)|
-|  |  |
+| Zhaozhou | [Correlations between mass, stellar kinematics and gas metallicity in Eagle galaxies](https://arxiv.org/pdf/1911.09571.pdf) |
 
 Nov. 28, 2019 -- DOA 502
 
