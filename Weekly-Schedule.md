@@ -13,7 +13,7 @@ Nov. 28, 2019 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  | |
+| Zhaozhou | [Universality in the structure of dark matter haloes over twenty orders of magnitude in halo mass](https://arxiv.org/pdf/1911.09720) |
 | |  |
 
 
