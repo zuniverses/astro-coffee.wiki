@@ -14,7 +14,7 @@ Nov. 28, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Zhaozhou | [Universality in the structure of dark matter haloes over twenty orders of magnitude in halo mass](https://arxiv.org/pdf/1911.09720) |
-| |  |
+| Haojie | [Modelling the large scale structure of the Universe as a function of cosmology and baryonic physics]  (https://arxiv.org/pdf/1911.08471.pdf)|
 
 
 Nov. 29, 2019 -- DOA 502
