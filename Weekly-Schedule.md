@@ -19,7 +19,7 @@ Nov. 28, 2019 -- DOA 502
 
 Nov. 29, 2019 -- DOA 502
 
-| Coordinator | Haojie |
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
 | |  |
