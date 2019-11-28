@@ -1,3 +1,31 @@
+Week 19
+-----
+Dec. 2, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Qi'an | |
+| | |
+
+Dec. 5, 2019 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  | |
+|  | |
+
+
+Dec. 6, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| | |
+| | |
+
+
 Week18
 -----
 Nov. 25, 2019 -- DOA 502
