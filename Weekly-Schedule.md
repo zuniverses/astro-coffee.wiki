@@ -50,7 +50,7 @@ Nov. 29, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Xiaokai | [Early-type galaxy density profiles from IllustrisTNG:II. Evolutionary trend of the total density profile](https://arxiv.org/pdf/1910.08552.pdf) |
+| Xiaokai | [Characterising the Structure of Halo Merger Trees Using aSingle Parameter: The Tree Entropy](https://arxiv.org/pdf/1911.11959.pdf) |
 | | |
 
 
