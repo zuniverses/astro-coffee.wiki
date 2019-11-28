@@ -51,7 +51,7 @@ Nov. 29, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Xiaokai | [Characterising the Structure of Halo Merger Trees Using aSingle Parameter: The Tree Entropy](https://arxiv.org/pdf/1911.11959.pdf) |
-| Yaru | |
+| Yaru | [Fisher for complements: Extracting cosmology and neutrino massfrom the counts-in-cells PDF](https://arxiv.org/abs/1911.11158)|
 
 
 
