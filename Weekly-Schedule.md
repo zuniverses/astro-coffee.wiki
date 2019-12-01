@@ -5,8 +5,8 @@ Dec. 2, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an | |
-| | |
+| Qi'an | [Living with Neighbors. II. Statistical Analysis of Flybys and Mergers of Dark Matter Halos in Cosmological Simulations](https://arxiv.org/abs/1911.11782) |
+| Ying | [How Accurately Can We Detect the Splashback Radius of Dark Matter Halos and its Correlation With Accretion Rate?](https://arxiv.org/abs/1911.09295)|
 
 Dec. 5, 2019 -- DOA 502
 
