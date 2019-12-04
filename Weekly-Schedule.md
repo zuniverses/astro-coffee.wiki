@@ -13,7 +13,7 @@ Dec. 5, 2019 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  | |
+| Zhejie | [Measuring the BAO peak position with different galaxy selections](https://arxiv.org/abs/1912.01099)|
 |  | |
 
 
