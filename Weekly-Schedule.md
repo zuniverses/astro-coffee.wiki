@@ -14,7 +14,7 @@ Dec. 5, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Zhejie | [Measuring the BAO peak position with different galaxy selections](https://arxiv.org/abs/1912.01099)|
-|  | |
+| Xiaokai| [Probing the azimuthal environment of galaxies around clustersfrom cluster core to cosmic filaments](https://arxiv.org/pdf/1912.00655.pdf)|
 
 
 Dec. 6, 2019 -- DOA 502
