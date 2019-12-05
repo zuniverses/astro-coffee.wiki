@@ -13,17 +13,17 @@ Dec. 5, 2019 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Zhejie | [Measuring the BAO peak position with different galaxy selections](https://arxiv.org/abs/1912.01099)|
+| Zhejie | [Computing the Small-Scale Galaxy Power Spectrum and Bispectrum in Configuration-Space](https://arxiv.org/abs/1912.01010)|
 | Xiaokai| [Probing the azimuthal environment of galaxies around clustersfrom cluster core to cosmic filaments](https://arxiv.org/pdf/1912.00655.pdf)|
-
 
 Dec. 6, 2019 -- DOA 502
 
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
+| Haojie | [Measuring the BAO peak position with different galaxy selections](https://arxiv.org/abs/1912.01099)|
 | | |
-| | |
+
 
 
 Week18
