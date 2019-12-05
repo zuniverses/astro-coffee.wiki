@@ -22,8 +22,7 @@ Dec. 6, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Haojie | [Measuring the BAO peak position with different galaxy selections](https://arxiv.org/abs/1912.01099)|
-| Jesse | [X-shooter Spectroscopy and HST Imaging of 15 Ultra Massive Quiescent Galaxies at z≳2
-](https://arxiv.org/abs/1912.01619) |
+| Jesse | [X-shooter Spectroscopy and HST Imaging of 15 Ultra Massive Quiescent Galaxies at z≳2](https://arxiv.org/abs/1912.01619) |
 
 
 
