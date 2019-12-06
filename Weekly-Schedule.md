@@ -5,7 +5,7 @@ Dec. 9, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| | |
+| Zhaozhou | [Constraining the Milky Way Mass Profile with Phase-Space Distribution of Satellite Galaxies](https://arxiv.org/abs/1912.02086) |
 
 
 Dec. 12, 2019 -- DOA 502
