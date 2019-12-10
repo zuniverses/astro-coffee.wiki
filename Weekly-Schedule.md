@@ -18,10 +18,10 @@ Dec. 12, 2019 -- DOA 502
 
 Dec. 13, 2019 -- DOA 502
 
-| Coordinator | Haojie |
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| ||
+| Matt |[XXL Survey groups and clusters in the Hyper Suprime-Cam Survey. Scaling relations between X-ray properties and weak lensing mass](https://arxiv.org/abs/1912.02827) |
 
 
 Week 19
