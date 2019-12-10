@@ -13,7 +13,7 @@ Dec. 12, 2019 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|||
+|Qi'an||
 
 
 Dec. 13, 2019 -- DOA 502
