@@ -14,6 +14,8 @@ Dec. 12, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 |Qi'an|[The Activation of Galactic Nuclei and Their Accretion Rates are Linked to the Star Formation Rates and Bulge-types of Their Host Galaxies](https://arxiv.org/abs/1912.03633)|
+|Haojie|[Predicting dark matter halo formation in N-body simulations with deep regression networks](https://arxiv.org/pdf/1912.04299)|
+
 
 
 Dec. 13, 2019 -- DOA 502
