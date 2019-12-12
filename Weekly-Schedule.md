@@ -24,7 +24,7 @@ Dec. 13, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Matt |[XXL Survey groups and clusters in the Hyper Suprime-Cam Survey. Scaling relations between X-ray properties and weak lensing mass](https://arxiv.org/abs/1912.02827) |
-
+| Xiaokai |[Feeding of active galactic nuclei by dynamical perturbations](https://arxiv.org/pdf/1912.04717.pdf) |
 
 Week 19
 -----
