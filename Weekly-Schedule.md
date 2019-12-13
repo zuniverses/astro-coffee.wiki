@@ -8,7 +8,7 @@ Dec. 16, 2019 -- DOA 502
 |  |  |
 |  |  |
 
-Dec. 12, 2019 -- DOA 502
+Dec. 19, 2019 -- DOA 502
 
 | Coordinator | Haojie |
 | --- | ---|
@@ -18,7 +18,7 @@ Dec. 12, 2019 -- DOA 502
 
 
 
-Dec. 13, 2019 -- DOA 502
+Dec. 20, 2019 -- DOA 502
 
 | Coordinator | Haojie |
 | --- | ---|
