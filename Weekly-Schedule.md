@@ -1,3 +1,32 @@
+Week 21
+-----
+Dec. 16, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+Dec. 12, 2019 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| | |
+| | |
+
+
+
+Dec. 13, 2019 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| | |
+| | |
+
+
 Week 20
 -----
 Dec. 9, 2019 -- DOA 502
