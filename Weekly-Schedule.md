@@ -5,7 +5,7 @@ Dec. 16, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [Spectroscopic Tomography: A First Weak Lensing Detection Using Spectroscopic Redshifts Only](https://arxiv.org/abs/1912.05479) |
 |  |  |
 
 Dec. 19, 2019 -- DOA 502
