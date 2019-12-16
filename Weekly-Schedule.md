@@ -6,7 +6,7 @@ Dec. 16, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Jesse | [Spectroscopic Tomography: A First Weak Lensing Detection Using Spectroscopic Redshifts Only](https://arxiv.org/abs/1912.05479) |
-|  |  |
+| Haojie | [The Subaru HSC Galaxy Clustering with Photometric Redshift I: Dark Halo Masses Versus Baryonic Properties of Galaxies at 0.3<z<1.4](https://arxiv.org/abs/1912.05668) |
 
 Dec. 19, 2019 -- DOA 502
 
