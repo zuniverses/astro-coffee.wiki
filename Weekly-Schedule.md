@@ -13,7 +13,7 @@ Dec. 19, 2019 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| | |
+| Xiaokai| [ PROBING THE ORIGIN OF DIFFUSE RADIO EMISSION IN THE COOL-CORE OF THE PHOENIX GALAXY CLUSTER ](https://arxiv.org/pdf/1912.07853.pdf)|
 | | |
 
 Dec. 20, 2019 -- DOA 502
