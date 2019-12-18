@@ -16,16 +16,13 @@ Dec. 19, 2019 -- DOA 502
 | | |
 | | |
 
-
-
 Dec. 20, 2019 -- DOA 502
 
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
+| Zhejie |[Mitigating the impact of fiber assignment on clustering measurements from deep galaxy redshift surveys](https://arxiv.org/abs/1912.06583) |
 | | |
-| | |
-
 
 Week 20
 -----
