@@ -14,7 +14,7 @@ Dec. 19, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Xiaokai| [ PROBING THE ORIGIN OF DIFFUSE RADIO EMISSION IN THE COOL-CORE OF THE PHOENIX GALAXY CLUSTER ](https://arxiv.org/pdf/1912.07853.pdf)|
-| | |
+| Ying |[Probing black hole accretion tracks, scaling relations and radiative efficiencies from stacked X-ray active galactic nuclei ](https://arxiv.org/abs/1912.06153) |
 
 Dec. 20, 2019 -- DOA 502
 
