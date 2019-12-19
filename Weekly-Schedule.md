@@ -22,7 +22,7 @@ Dec. 20, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Zhejie |[Mitigating the impact of fiber assignment on clustering measurements from deep galaxy redshift surveys](https://arxiv.org/abs/1912.06583) |
-| | |
+| Qi'an |[Violent Buckling Benefits Galactic Bars](https://arxiv.org/abs/1912.08190) |
 
 Week 20
 -----
