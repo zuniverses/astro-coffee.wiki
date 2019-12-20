@@ -1,3 +1,30 @@
+Week 22
+-----
+Dec. 23, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jiaxin | [Probing Cosmic Ray Transport with Radio Synchrotron Harps in the Galactic Center](https://arxiv.org/abs/1912.08491) |
+|  |  |
+
+Dec. 26, 2019 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| |  |
+|  |  |
+
+Dec. 27, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
 Week 21
 -----
 Dec. 16, 2019 -- DOA 502
