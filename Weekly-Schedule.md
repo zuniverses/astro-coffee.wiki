@@ -6,7 +6,7 @@ Dec. 23, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Jiaxin | [Probing Cosmic Ray Transport with Radio Synchrotron Harps in the Galactic Center](https://arxiv.org/abs/1912.08491) |
-|  |  |
+| Ying | [Galaxy sizes and the galaxy-halo connection -- I: the remarkable tightness of the size distributions](https://arxiv.org/abs/1912.02831) |
 
 Dec. 26, 2019 -- DOA 502
 
