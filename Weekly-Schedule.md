@@ -13,7 +13,7 @@ Dec. 26, 2019 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| |  |
+| Zhaozhou | [A catalog of galaxy clusters identified from SCUSS, SDSS, and unWISE](https://arxiv.org/abs/1912.10909) |
 |  |  |
 
 Dec. 27, 2019 -- DOA 502
