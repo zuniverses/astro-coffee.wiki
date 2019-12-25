@@ -14,7 +14,7 @@ Dec. 26, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Zhaozhou | [A catalog of galaxy clusters identified from SCUSS, SDSS, and unWISE](https://arxiv.org/abs/1912.10909) |
-| Xiaokai |  |
+| Xiaokai | [Detection of missing baryons in galaxy groups with kinetic Sunyaev-Zel'dovich effect](https://arxiv.org/abs/1912.10152) |
 
 Dec. 27, 2019 -- DOA 502
 
