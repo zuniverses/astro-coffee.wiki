@@ -14,14 +14,14 @@ Dec. 26, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Zhaozhou | [A catalog of galaxy clusters identified from SCUSS, SDSS, and unWISE](https://arxiv.org/abs/1912.10909) |
-|  |  |
+| Xiaokai |  |
 
 Dec. 27, 2019 -- DOA 502
 
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Yuanye | [The Variability of the Star Formation Rate in Galaxies: I. Star Formation Histories Traced by EW(Hα) and EW(HδA)](https://arxiv.org/abs/1912.06523) |
 |  |  |
 
 
