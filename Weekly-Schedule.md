@@ -22,7 +22,7 @@ Dec. 27, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Yuanye | [The Variability of the Star Formation Rate in Galaxies: I. Star Formation Histories Traced by EW(Hα) and EW(HδA)](https://arxiv.org/abs/1912.06523) |
-|  |  |
+| Zhejie | [Cosmological Signatures of Dark Sector Physics: The Evolution of Haloes and Spin Alignment](https://arxiv.org/abs/1912.10595) |
 
 
 Week 21
