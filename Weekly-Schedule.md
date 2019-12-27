@@ -5,7 +5,7 @@ Dec. 30, 2019 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [Lower AGN Abundance in Galaxy Clusters at z < 0.5](https://arxiv.org/abs/1912.10342) |
 |  |  |
 
 Jan. 2, 2020 -- DOA 502
