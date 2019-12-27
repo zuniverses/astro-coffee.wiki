@@ -1,3 +1,31 @@
+Week 23
+-----
+Dec. 30, 2019 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+Jan. 2, 2020 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+Jan. 3, 2020 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+
 Week 22
 -----
 Dec. 23, 2019 -- DOA 502
