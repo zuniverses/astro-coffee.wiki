@@ -6,7 +6,7 @@ Dec. 30, 2019 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Jesse | [Lower AGN Abundance in Galaxy Clusters at z < 0.5](https://arxiv.org/abs/1912.10342) |
-|  |  |
+| Qi'an |  |
 
 Jan. 2, 2020 -- DOA 502
 
