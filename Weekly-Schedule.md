@@ -22,8 +22,7 @@ Jan. 3, 2020 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Haojie | [Semi-analytic modeling of AGNs: auto-correlation function and halo occupation](https://arxiv.org/abs/1912.11772) | 
-|  |  |
-
+| Minji | [Single-field inflation in models with an R2 term](https://arxiv.org/abs/1912.12757) |
 
 
 Week 22
