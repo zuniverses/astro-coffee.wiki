@@ -21,7 +21,7 @@ Jan. 3, 2020 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Haojie | [Semi-analytic modeling of AGNs: auto-correlation function and halo occupation](https://arxiv.org/abs/1912.11772) | 
 |  |  |
 
 
