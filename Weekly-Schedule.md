@@ -5,7 +5,7 @@ Jan. 6, 2020 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| |  |
+| Hai | [A gigaparsec-scale local void and the Hubble tension](https://arxiv.org/abs/1912.12600) |
 |  |   |
 
 Jan. 9, 2020 -- DOA 502
