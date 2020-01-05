@@ -6,7 +6,7 @@ Jan. 6, 2020 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Hai | [A gigaparsec-scale local void and the Hubble tension](https://arxiv.org/abs/1912.12600) |
-|  |   |
+| Jesse | [Spectroscopic confirmation of a mature galaxy cluster at redshift two](https://arxiv.org/abs/2001.00549) |
 
 Jan. 9, 2020 -- DOA 502
 
