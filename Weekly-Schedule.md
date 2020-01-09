@@ -22,8 +22,8 @@ Jan. 10, 2020 -- DOA 502
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  | 
-|  |  |
+| Zhi | [Testing the Prediction of Fuzzy Dark Matter Theory in the Milky Way Center](https://arxiv.org/abs/2001.00318) | 
+| Ying | [The splashback radius of optically selected clusters with Subaru HSC Second Public Data Release](https://arxiv.org/abs/2001.01160) |
 
 
 Week 23
