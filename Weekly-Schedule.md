@@ -13,7 +13,7 @@ Jan. 9, 2020 -- DOA 502
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Hai | [Early-type Host Galaxies of Type Ia Supernovae. II. Evidence for Luminosity Evolution in Supernova Cosmology](https://arxiv.org/abs/1912.04903) |
 |  |  |
 
 Jan. 10, 2020 -- DOA 502
