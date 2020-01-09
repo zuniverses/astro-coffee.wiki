@@ -14,6 +14,7 @@ Jan. 9, 2020 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Hai | [Early-type Host Galaxies of Type Ia Supernovae. II. Evidence for Luminosity Evolution in Supernova Cosmology](https://arxiv.org/abs/1912.04903) |
+| Xiaokai | [The Strikingly Metal-rich Halo of the Sombrero Galaxy](https://arxiv.org/pdf/2001.01670.pdf) |
 |  |  |
 
 Jan. 10, 2020 -- DOA 502
