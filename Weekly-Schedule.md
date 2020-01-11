@@ -1,3 +1,32 @@
+Week 25
+-----
+Jan. 13, 2020 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Zhaozhou | [The stellar-to-halo mass relation over the last 12 Gyr](https://arxiv.org/abs/2001.02230) |
+|  |  |
+
+Jan. 16, 2020 -- DOA 502
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+Jan. 17, 2020 -- DOA 502
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  | 
+|  |  |
+
+
+
 Week 24
 -----
 Jan. 6, 2020 -- DOA 502
