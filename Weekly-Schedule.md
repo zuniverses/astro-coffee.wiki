@@ -6,7 +6,7 @@ Jan. 13, 2020 -- DOA 502
 | --- | ---|
 | speaker | arxiv link |
 | Zhaozhou | [The stellar-to-halo mass relation over the last 12 Gyr](https://arxiv.org/abs/2001.02230) |
-|  |  |
+| Ying/Minji | [Large Scale Structure Reconstruction with Short-Wavelength Modes](https://arxiv.org/abs/2001.02780) |
 
 Jan. 16, 2020 -- DOA 502
 
