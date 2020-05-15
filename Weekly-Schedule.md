@@ -1,3 +1,35 @@
+Week 26
+-----
+May 18, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | [Accretion of Galaxy Groups into Galaxy Clusters] (https://arxiv.org/abs/2005.05344) |
+| |  |
+
+May 19, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+May 22, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  | 
+|  |  |
+
+
+
+
+
+
 Week 25
 -----
 Jan. 13, 2020 -- DOA 502
