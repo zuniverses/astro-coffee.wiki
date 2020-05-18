@@ -13,7 +13,7 @@ May 19, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Zhaozhou | [SatGen: a semi-analytical satellite galaxy generator -- I. The model and its application to Local-Group satellite statistics](https://arxiv.org/abs/2005.05974) |
 |  |  |
 
 
