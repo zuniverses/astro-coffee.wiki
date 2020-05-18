@@ -6,7 +6,7 @@ May 18, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Jesse | [Accretion of Galaxy Groups into Galaxy Clusters](https://arxiv.org/abs/2005.05344) |
-| |  |
+| Ying | [Concentrations of Dark Haloes Emerge from their Merger Histories](https://arxiv.org/pdf/2004.13732.pdf) |
 
 May 19, 2020 -- Zoom
 
