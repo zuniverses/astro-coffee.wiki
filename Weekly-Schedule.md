@@ -24,7 +24,7 @@ May 22, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Zhejie Ding | TBD | 
-|  |  |
+| Haojie |  TBD |
 
 
 
