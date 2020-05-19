@@ -14,6 +14,7 @@ May 19, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Zhaozhou | [SatGen: a semi-analytical satellite galaxy generator -- I. The model and its application to Local-Group satellite statistics](https://arxiv.org/abs/2005.05974) |
+| Xiaokai | [Bar rejuvenation in S0 galaxies?](https://arxiv.org/pdf/2005.07387.pdf) |
 |  |  |
 
 
