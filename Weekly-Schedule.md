@@ -23,7 +23,7 @@ May 22, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Zhejie Ding | TBD | 
+| Zhejie Ding | https://arxiv.org/pdf/2005.10204.pdf | 
 | Haojie |  TBD |
 
 
