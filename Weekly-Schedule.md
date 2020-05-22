@@ -1,5 +1,33 @@
 Week 26
 -----
+May 25, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Haojie |  |
+| Ying |  |
+
+May 26, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Qi'an |  |
+| |  |
+
+
+May 29, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| |  | 
+|  |   |
+
+
+Week 26
+-----
 May 18, 2020 -- Zoom
 
 | Coordinator | Jesse |
@@ -24,7 +52,7 @@ May 22, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Zhejie Ding | [Impact of systematics on cosmological parameters from future Galaxy Clusters surveys](https://arxiv.org/pdf/2005.10204.pdf) | 
-| Haojie |  TBD |
+|  |  TBD |
 
 
 
