@@ -5,7 +5,7 @@ May 25, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Haojie |  |
+| Haojie | [Accretion of Galaxy Groups into Galaxy Clusters](https://arxiv.org/abs/2005.05344)  |
 | Ying |  |
 
 May 26, 2020 -- Zoom
