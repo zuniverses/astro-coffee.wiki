@@ -13,7 +13,7 @@ May 26, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [SDSS-IV MaNGA: Spatially resolved star formation in barred galaxies](https://arxiv.org/abs/2005.08987v1) |
 | Hai | [Testing Low-Redshift Cosmic Acceleration with Large-Scale Structure](https://arxiv.org/pdf/2001.11044.pdf) |
 
 
