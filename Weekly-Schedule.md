@@ -6,7 +6,7 @@ May 25, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Haojie | [What has quenched the massive spiral galaxies?](https://arxiv.org/pdf/2005.09663.pdf)  |
-| Ying |  |
+| Ying |  [A Cold, Massive, Rotating Disk Galaxy 1.5 Billion Years after the Big Bang](https://www.nature.com/articles/s41586-020-2276-y)|
 
 May 26, 2020 -- Zoom
 
@@ -14,7 +14,7 @@ May 26, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Qi'an |  |
-| |  |
+| Hai | [Testing Low-Redshift Cosmic Acceleration with Large-Scale Structure](https://arxiv.org/pdf/2001.11044.pdf) |
 
 
 May 29, 2020 -- Zoom
