@@ -23,7 +23,7 @@ May 29, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Jesse + Xioakai| [Is Diffuse Intracluster Light a Good Tracer of Galaxy Cluster Matter Distribution](https://arxiv.org/abs/2005.12275) | 
-|  |   |
+| Qingyang | [The Three Hundred Project: the stellar and gas profiles](https://arxiv.org/pdf/2005.06135.pdf)|
 
 
 Week 26
