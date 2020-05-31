@@ -1,5 +1,34 @@
 Week 27
 -----
+June 1, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| |   |
+|  |  |
+
+May 26, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| |  |
+|  |  |
+
+
+May 29, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| |  | 
+| | |
+
+
+
+Week 27
+-----
 May 25, 2020 -- Zoom
 
 | Coordinator | Jesse |
