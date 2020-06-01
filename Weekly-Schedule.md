@@ -10,16 +10,13 @@ June 2, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Jesse | [The Mass Distribution of the Intra-Cluster Light in Galaxy Groups and Clusters](https://arxiv.org/pdf/2005.13763.pdf)  |
-| Haojie |[A census of baryons in the Universe from localized fast radio burst](https://www.nature.com/articles/s41586-020-2300-2) |
-
 
 June 5, 2020 -- Zoom
 
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| |  | 
-| | |
+| Haojie |[A census of baryons in the Universe from localized fast radio burst](https://www.nature.com/articles/s41586-020-2300-2) |
 
 
 
