@@ -5,7 +5,7 @@ June 1, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| |   |
+| Jesse | [The Mass Distribution of the Intra-Cluster Light in Galaxy Groups and Clusters](https://arxiv.org/pdf/2005.13763.pdf)  |
 |  |  |
 
 May 26, 2020 -- Zoom
