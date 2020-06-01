@@ -2,22 +2,18 @@ Week 27
 -----
 June 1, 2020 -- Zoom
 
+Cancelled due to Zoom issues (for Jesse)
+
+June 2, 2020 -- Zoom
+
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
 | Jesse | [The Mass Distribution of the Intra-Cluster Light in Galaxy Groups and Clusters](https://arxiv.org/pdf/2005.13763.pdf)  |
 |  |  |
 
-May 26, 2020 -- Zoom
 
-| Coordinator | Jesse |
-| --- | ---|
-| speaker | arxiv link |
-| |  |
-|  |  |
-
-
-May 29, 2020 -- Zoom
+June 5, 2020 -- Zoom
 
 | Coordinator | Jesse |
 | --- | ---|
