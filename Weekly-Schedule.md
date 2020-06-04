@@ -24,8 +24,9 @@ June 2, 2020 -- Zoom
 June 5, 2020 -- Zoom
 
 | Coordinator | Jesse |
-| I-Non Chiu |  [A clustering-based self-calibration of the richness-to-mass relation of CAMIRA galaxy clusters out to z≈1.1 in the Hyper Suprime-Cam survey](https://ui.adsabs.harvard.edu/abs/2020arXiv200513564C/abstract)|
+| --- | ---|
 | speaker | arxiv link |
+| I-Non Chiu |  [A clustering-based self-calibration of the richness-to-mass relation of CAMIRA galaxy clusters out to z≈1.1 in the Hyper Suprime-Cam survey](https://ui.adsabs.harvard.edu/abs/2020arXiv200513564C/abstract)|
 | Haojie |[A census of baryons in the Universe from localized fast radio burst](https://www.nature.com/articles/s41586-020-2300-2) |
 
 
