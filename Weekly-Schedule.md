@@ -6,7 +6,23 @@ June 8, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Haojie | [Building a digital twin of a luminous red galaxy spectroscopic survey: galaxy properties and clustering covariance](https://arxiv.org/pdf/2006.00612.pdf)  |
+|  |  |
 
+June 9, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+June 5, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
 
 Week 28
 -----
