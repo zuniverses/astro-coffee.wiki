@@ -6,7 +6,7 @@ June 8, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Haojie | [Building a digital twin of a luminous red galaxy spectroscopic survey: galaxy properties and clustering covariance](https://arxiv.org/pdf/2006.00612.pdf)  |
-|  |  |
+|Hai | [A measurement of the Hubble constant from Type II supernovae](https://arxiv.org/pdf/2006.03412.pdf)|
 
 June 9, 2020 -- Zoom
 
