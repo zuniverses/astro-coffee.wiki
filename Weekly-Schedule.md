@@ -21,7 +21,7 @@ June 5, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+|  Matt | [Distinguishing cosmologies using the turn-around radius near galaxy clusters](https://arxiv.org/pdf/1906.04748.pdf) |
 |  |  |
 
 Week 28
