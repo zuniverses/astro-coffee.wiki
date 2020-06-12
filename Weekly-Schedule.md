@@ -16,13 +16,13 @@ June 9, 2020 -- Zoom
 |  |  |
 |  |  |
 
-June 5, 2020 -- Zoom
+June 12, 2020 -- Zoom
 
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
 |  Matt | [Distinguishing cosmologies using the turn-around radius near galaxy clusters](https://arxiv.org/pdf/1906.04748.pdf) |
-|  |  |
+| Jesse | [Identifying galaxy groups at high redshift from incomplete spectroscopic data: I. The group finder and application to zCOSMOS](https://arxiv.org/abs/2006.05426) |
 
 Week 28
 -----
