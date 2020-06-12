@@ -1,3 +1,30 @@
+Week 30
+-----
+June 15, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+June 16, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+June 19, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|   |   |
+|   |   |
+
+
 Week 29
 -----
 June 8, 2020 -- Zoom
