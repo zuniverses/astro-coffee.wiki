@@ -5,15 +5,14 @@ June 15, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
-|  |   |
+Cancelled
 
 June 16, 2020 -- Zoom
 
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [The Massive and Distant Clusters ofWISESurvey X: Results from a Sunyaev-Zeldovich Effect PilotStudy of Massive Galaxy Clusters atz >1using the GBT+MUSTANG2](https://arxiv.org/pdf/2006.06703.pdf) |
 |  |  |
 
 June 19, 2020 -- Zoom
