@@ -20,7 +20,7 @@ June 19, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  Haojie | TBD  |
+|  Haojie | [The intrinsic SFRF and sSFRF of galaxies: comparing SDSS observation with IllustrisTNG simulation](https://arxiv.org/pdf/2006.08634.pdf) |
 |   |   |
 
 
