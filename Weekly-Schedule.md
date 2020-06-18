@@ -21,7 +21,7 @@ June 19, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 |  Haojie | [The intrinsic SFRF and sSFRF of galaxies: comparing SDSS observation with IllustrisTNG simulation](https://arxiv.org/pdf/2006.08634.pdf) |
-| Zhejie | [Accurately Weighing Neutrinos with Cosmological Surveys (https://arxiv.org/abs/2006.09395)] 
+|  Zhejie | [Accurately Weighing Neutrinos with Cosmological Surveys (https://arxiv.org/abs/2006.09395)] | 
 |   |   |
 
 
