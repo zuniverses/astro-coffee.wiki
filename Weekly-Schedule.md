@@ -1,3 +1,31 @@
+Week 31
+-----
+June 22, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Zhaozhou |  |
+|  |  |
+
+June 23, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+June 26, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|   |   | 
+|   |   |
+
+
 Week 30
 -----
 June 15, 2020 -- Zoom
