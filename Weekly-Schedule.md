@@ -5,7 +5,7 @@ June 22, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Zhaozhou |  |
+| Zhaozhou | [GAMA+KiDS: Empirical correlations between halo mass and other galaxy properties near the knee of the stellar-to-halo mass relation](https://arxiv.org/pdf/2006.10040.pdf) |
 |  |  |
 
 June 23, 2020 -- Zoom
