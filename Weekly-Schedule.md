@@ -14,7 +14,7 @@ June 23, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Jesse | [KiDS+GAMA: The weak lensing calibrated stellar-to-halo mass relation of central and satellite galaxies](https://arxiv.org/pdf/2006.10777.pdf) |
-|  |  |
+| Matt | [Correlations between Triaxial Shapes and Formation History of Dark Matter Halos](https://arxiv.org/pdf/2006.09420.pdf) |
 
 June 26, 2020 -- Zoom
 
