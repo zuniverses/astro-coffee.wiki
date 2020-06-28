@@ -1,3 +1,30 @@
+Week 32
+-----
+June 29, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+June 30, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+July 3, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
 Week 31
 -----
 June 22, 2020 -- Zoom
@@ -21,9 +48,8 @@ June 26, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
-|   |   | 
-|   |   |
+Cancelled due to Dragon Boat Festival Holiday
+
 
 
 Week 30
