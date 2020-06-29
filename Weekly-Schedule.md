@@ -21,7 +21,7 @@ July 3, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Haojie |  |
 |  |  |
 
 
