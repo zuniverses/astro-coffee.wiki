@@ -5,7 +5,7 @@ June 29, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [Evidence for radially independent size growth of early-typegalaxies in clusters](https://arxiv.org/pdf/2006.13237.pdf) |
 |  |  |
 
 June 30, 2020 -- Zoom
