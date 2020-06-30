@@ -13,8 +13,7 @@ June 30, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
-|  |  |
+cancelled
 
 July 3, 2020 -- Zoom
 
@@ -22,7 +21,7 @@ July 3, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Haojie |  |
-|  |  |
+| Xiaokai |  |
 
 
 Week 31
