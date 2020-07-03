@@ -21,7 +21,7 @@ July 3, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Haojie |  |
-| Xiaokai |  |
+| Xiaokai | [GASP XXI. Star formation rates in the tails of galaxies undergoing ram-pressure stripping](https://arxiv.org/pdf/2006.16032.pdf) |
 
 
 Week 31
