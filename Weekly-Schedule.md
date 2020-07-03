@@ -20,7 +20,7 @@ July 3, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Haojie |  |
+| Haojie | [A Redefinition of the Halo Boundary Leads to a Simple yet Accurate Halo Model of Large Scale Structure](https://arxiv.org/pdf/2006.12751.pdf) |
 | Xiaokai | [GASP XXI. Star formation rates in the tails of galaxies undergoing ram-pressure stripping](https://arxiv.org/pdf/2006.16032.pdf) |
 
 
