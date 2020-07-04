@@ -5,7 +5,7 @@ July 6, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an | [Bars formed in galaxy merging and their classification with deep learning](https://arxiv.org/pdf/2006.14847.pdf) |
 |  |  |
 
 July 7, 2020 -- Zoom
