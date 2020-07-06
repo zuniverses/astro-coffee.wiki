@@ -6,7 +6,9 @@ July 6, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Qi'an | [Bars formed in galaxy merging and their classification with deep learning](https://arxiv.org/pdf/2006.14847.pdf) |
-| Haojie |  |
+| Hai Yu | [Strong lensing as a giant telescope to localize the host galaxy of gravitational wave event](https://arxiv.org/pdf/2007.00828.pdf) |
+| | [Localizing merging black holes with sub-arcsecond precision using gravitational-wave lensing](https://arxiv.org/pdf/2004.13811.pdf) |
+
 
 July 7, 2020 -- Zoom
 
