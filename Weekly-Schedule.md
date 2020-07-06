@@ -23,7 +23,7 @@ July 10, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Haojie |   |
 |  |   |
 
 Week 32
