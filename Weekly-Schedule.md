@@ -15,7 +15,7 @@ July 7, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Zhiwei |  |
+| Zhiwei | [The impact of projection effects on cluster observables: stacked lensing and projected clustering] (https://arxiv.org/abs/2002.03867) |
 |  |  |
 
 July 10, 2020 -- Zoom
