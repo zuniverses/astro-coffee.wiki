@@ -6,7 +6,7 @@ July 13, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Haojie |  |
-|  |  |
+| Zhaozhou |  |
 
 
 
