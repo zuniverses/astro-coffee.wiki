@@ -1,5 +1,33 @@
 Week 33
 -----
+July 13, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Haojie |  |
+|  |  |
+
+
+
+July 14, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Qi'an|  |
+|  |  |
+
+July 17, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+Week 33
+-----
 July 6, 2020 -- Zoom
 
 | Coordinator | Jesse |
@@ -23,8 +51,7 @@ July 10, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Haojie |   |
-|  |   |
+cancelled
 
 Week 32
 -----
