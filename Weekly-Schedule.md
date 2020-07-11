@@ -15,7 +15,7 @@ July 14, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an|  |
+| Qi'an|[Bar Classification based on the Potential Map](https://arxiv.org/abs/2007.04430)|
 |  |  |
 
 July 17, 2020 -- Zoom
