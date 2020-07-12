@@ -6,7 +6,7 @@ July 13, 2020 -- Zoom
 | --- | ---|
 | speaker | arxiv link |
 | Haojie |  |
-| Zhaozhou |  |
+| Zhaozhou | [Lopsided Satellite Distributions around Isolated Host Galaxies](https://arxiv.org/pdf/2007.04703.pdf) |
 
 
 
