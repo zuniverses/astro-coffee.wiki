@@ -23,7 +23,7 @@ July 17, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Qingyang |   |
 |  |   |
 
 Week 33
