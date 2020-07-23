@@ -23,7 +23,7 @@ July 24, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Jesse | [ASSEMBLY CONFORMITY OF STRUCTURE GROWTH: FOSSIL VERSUS NORMAL GROUPS OF GALAXIES](https://arxiv.org/pdf/2007.11021.pdf)  |
 |  |   |
 
 
