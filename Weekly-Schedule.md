@@ -1,3 +1,31 @@
+Week 35
+-----
+July 27, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+
+July 28, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+July 31, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
 Week 34 
 -----
 July 20, 2020 -- Zoom
