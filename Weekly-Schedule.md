@@ -5,8 +5,7 @@ July 27, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
-|  |  |
+Cancelled
 
 
 
@@ -15,7 +14,7 @@ July 28, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Ying | [Properties of the CGM and IGM: constraints on galaxy formation models from the Sunyaev-Zel'dovich effect](https://arxiv.org/abs/2007.11583) |
 |  |  |
 
 July 31, 2020 -- Zoom
@@ -23,7 +22,7 @@ July 31, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Qi'an |   |
 |  |   |
 
 Week 34 
