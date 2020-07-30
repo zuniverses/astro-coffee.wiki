@@ -22,8 +22,8 @@ July 31, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |   |
-|  |   |
+| Hongyu | [Universal conditional distribution function of [OII] luminosity of galaxies, and prediction for the [OII] luminosity function at redshift](https://arxiv.org/abs/2007.12878)  |
+| Jesse | [A Self-Calibrating Halo-Based Galaxy Group Finder: Algorithm and Tests](https://arxiv.org/pdf/2007.12200.pdf)  |
 
 Week 34 
 -----
