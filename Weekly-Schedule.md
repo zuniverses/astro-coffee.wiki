@@ -14,12 +14,12 @@ August 4, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 |  |  |
 
 August 7, 2020 -- Zoom
 
-| Coordinator | Jesse |
+| Coordinator | ? |
 | --- | ---|
 | speaker | arxiv link |
 |  |  |
