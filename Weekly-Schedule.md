@@ -5,8 +5,7 @@ August 3, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an | [How Many Components? Quantifying the Complexity of the Metallicity Distribution in the Milky Way Bulge with APOGEE](https://arxiv.org/abs/2007.13967) |
-| Zhaozhou | [Diversity of dark matter density profiles in the Galactic dwarf spheroidal satellites](https://arxiv.org/pdf/2007.13780.pdf) |
+
  
 
 August 4, 2020 -- Zoom
@@ -14,8 +13,8 @@ August 4, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
-|  |  |
+| Qi'an | [How Many Components? Quantifying the Complexity of the Metallicity Distribution in the Milky Way Bulge with APOGEE](https://arxiv.org/abs/2007.13967) |
+| Zhaozhou | [Diversity of dark matter density profiles in the Galactic dwarf spheroidal satellites](https://arxiv.org/pdf/2007.13780.pdf) |
 
 August 7, 2020 -- Zoom
 
