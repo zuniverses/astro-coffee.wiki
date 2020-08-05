@@ -10,7 +10,7 @@ August 3, 2020 -- Zoom
 
 August 4, 2020 -- Zoom
 
-| Coordinator | Jesse |
+| Coordinator | Zhaozhou |
 | --- | ---|
 | speaker | arxiv link |
 | Qi'an | [How Many Components? Quantifying the Complexity of the Metallicity Distribution in the Milky Way Bulge with APOGEE](https://arxiv.org/abs/2007.13967) |
@@ -18,7 +18,7 @@ August 4, 2020 -- Zoom
 
 August 7, 2020 -- Zoom
 
-| Coordinator | ? |
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
 |  |  |
