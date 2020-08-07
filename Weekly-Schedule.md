@@ -1,4 +1,31 @@
-Week 35
+Week 37
+-----
+August 10, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+
+ 
+
+August 11, 2020 -- Zoom
+
+| Coordinator | Zhaozhou |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+August 14, 2020 -- Zoom
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+Week 36
 -----
 August 3, 2020 -- Zoom
 
@@ -21,8 +48,8 @@ August 7, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
-|  |  |
+| Xiaokai |  |
+| Ying |  |
 
 
 Week 35
