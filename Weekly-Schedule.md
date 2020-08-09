@@ -5,7 +5,8 @@ August 10, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-
+| Jesse | [Protoclusters atz=5.7: A view from the MultiDarkgalaxies](https://arxiv.org/pdf/2008.01816.pdf) |
+|  |  |
  
 
 August 11, 2020 -- Zoom
