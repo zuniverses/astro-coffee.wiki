@@ -1,6 +1,6 @@
 Week 37
 -----
-August 10, 2020 -- Zoom
+August 10, 2020 -- Tencent
 
 | Coordinator | Jesse |
 | --- | ---|
@@ -11,7 +11,7 @@ August 10, 2020 -- Zoom
 
 August 11, 2020 -- Zoom
 
-| Coordinator | Zhaozhou |
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
 |  |   |
