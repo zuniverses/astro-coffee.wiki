@@ -1,3 +1,30 @@
+Week 38
+-----
+August 17, 2020 -- Tencent
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Matt |  |
+|  |  |
+ 
+
+August 18, 2020 -- Tencent
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+August 21, 2020 -- Tencent
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
 Week 37
 -----
 August 10, 2020 -- Tencent
@@ -22,7 +49,7 @@ August 14, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Haojie |  |
 |  |  |
 
 
