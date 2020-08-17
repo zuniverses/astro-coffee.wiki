@@ -14,7 +14,7 @@ August 18, 2020 -- Zoom
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Zhaozhou | [Orbital distribution of infalling satellite halos across cosmic time](https://arxiv.org/abs/2008.05710)  |
 |  |   |
 
 August 21, 2020 -- Tencent
