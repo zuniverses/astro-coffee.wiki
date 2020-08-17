@@ -5,11 +5,11 @@ August 17, 2020 -- Tencent
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Matt |  |
+| Matt | [A natural boundary of dark matter halo revealed at the minimum bias and maximum infall location](https://arxiv.org/pdf/2008.03477.pdf) |
 |  |  |
  
 
-August 18, 2020 -- Tencent
+August 18, 2020 -- Zoom
 
 | Coordinator | Jesse |
 | --- | ---|
@@ -19,11 +19,11 @@ August 18, 2020 -- Tencent
 
 August 21, 2020 -- Tencent
 
-| Coordinator | Jesse |
+| Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
 |  |  |
-|  |  |
+
 
 Week 37
 -----
@@ -44,13 +44,12 @@ August 11, 2020 -- Zoom
 |  |   |
 |  |   |
 
-August 14, 2020 -- Zoom
+August 14, 2020 -- Tencent
 
-| Coordinator | Jesse |
+| Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Haojie |  |
-|  |  |
+| Haojie | [Dissecting and Modelling Galaxy Assembly Bias](https://arxiv.org/pdf/2007.05545.pdf) |
 
 
 Week 36
