@@ -1,3 +1,30 @@
+Week 39
+-----
+August 24, 2020 -- Tencent
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | [The Stellar Mass Assembly of Low Redshift, Massive, Central Galaxies in SDSS and the TNG300 simulation](https://arxiv.org/abs/2008.05114) |
+|  |  |
+ 
+
+August 25, 2020 -- Tencent
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+August 28, 2020 -- Tencent
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+
+
 Week 38
 -----
 August 17, 2020 -- Tencent
