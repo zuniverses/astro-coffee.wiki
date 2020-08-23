@@ -22,7 +22,7 @@ August 28, 2020 -- Tencent
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 
 
 Week 38
