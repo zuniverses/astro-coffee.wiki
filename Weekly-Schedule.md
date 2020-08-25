@@ -23,6 +23,7 @@ August 28, 2020 -- Tencent
 | --- | ---|
 | speaker | arxiv link |
 | Qi'an |  |
+| Yuanye | [Gas accretion regulates the scatter of the mass-metallicity relation](https://arxiv.org/abs/2008.09127)  |
 
 
 Week 38
