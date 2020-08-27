@@ -22,7 +22,7 @@ August 28, 2020 -- Tencent
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [On the kinetic Sunyaev-Zel'dovich effect as an observational probe for halo spin bias](https://arxiv.org/abs/2008.08607) |
 | Yuanye | [Gas accretion regulates the scatter of the mass-metallicity relation](https://arxiv.org/abs/2008.09127)  |
 
 
