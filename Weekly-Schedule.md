@@ -1,3 +1,31 @@
+Week 40
+-----
+August 31, 2020 -- Tencent
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+ 
+
+September 1, 2020 -- Tencent
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+September 4, 2020 -- Tencent
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
 Week 39
 -----
 August 24, 2020 -- Tencent
