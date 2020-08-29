@@ -5,7 +5,7 @@ August 31, 2020 -- Tencent
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Min He | [Hyper Suprime-Cam Low Surface Brightness Galaxies II: A Hubble Space Telescope Study of the Globular Cluster Systems of Ultra-Diffuse Galaxies in Groups](https://arxiv.org/abs/2008.02806v1) |
 |  |  |
  
 
