@@ -14,7 +14,7 @@ September 1, 2020 -- Tencent
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Zhiwei | [Probing galaxy evolution in massive clusters using ACT and DES: splashback as a cosmic clock](https://arxiv.org/abs/2008.11663)  |
 |  |   |
 
 September 4, 2020 -- Tencent
