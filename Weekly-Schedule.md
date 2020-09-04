@@ -22,7 +22,7 @@ September 4, 2020 -- Tencent
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Matt |[The impact of massive neutrinos on halo assembly bias](https://arxiv.org/abs/2008.12265) |
 |  |  |
 
 
