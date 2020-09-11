@@ -1,3 +1,33 @@
+Week 41
+-----
+September 14, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse |  |
+|  |  |
+ 
+
+September 16, 2020 -- Large Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+September 17, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+
+
 Week 40
 -----
 August 31, 2020 -- Tencent
