@@ -5,7 +5,7 @@ September 14, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Jesse |  |
+| Jesse | [Extended radio AGN at z ~ 1 in the ORELSE survey: The confining effect of dense environments](https://arxiv.org/abs/2009.03343) |
 |  |  |
  
 
