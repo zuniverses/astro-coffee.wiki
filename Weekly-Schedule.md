@@ -22,7 +22,7 @@ September 17, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Zhaozhou | [A Unified Scenario for the Origin of Spiral and Elliptical Galaxy Structural Scaling Laws](https://arxiv.org/abs/2009.03916) |
 |  |  |
 
 
