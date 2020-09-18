@@ -14,7 +14,7 @@ September 16, 2020 -- Large Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Min He | [CO observations toward HI-rich Ultra Diffuse Galaxies](https://arxiv.org/abs/2008.11890) |
 |  |   |
 
 September 17, 2020 -- Small Conference Room
