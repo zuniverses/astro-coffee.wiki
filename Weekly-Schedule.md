@@ -15,7 +15,7 @@ September 16, 2020 -- Large Conference Room
 | --- | ---|
 | speaker | arxiv link |
 | Min He | [CO observations toward HI-rich Ultra Diffuse Galaxies](https://arxiv.org/abs/2008.11890) |
-|  |   |
+| Xiaokai Chen | [Correlations between supermassive black holes and hot gas atmospheres in IllustrisTNG and X-ray observations](https://arxiv.org/pdf/2009.06634.pdf)  |
 
 September 17, 2020 -- Small Conference Room
 
