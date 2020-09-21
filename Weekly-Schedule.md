@@ -22,7 +22,7 @@ September 17, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 |  |  |
 
 
