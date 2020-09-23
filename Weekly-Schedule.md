@@ -22,7 +22,7 @@ September 17, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [Dependence of the ratio of total to visible mass on observable properties of SDSS MaNGA galaxies](https://arxiv.org/abs/2009.10083) |
 |  |  |
 
 
