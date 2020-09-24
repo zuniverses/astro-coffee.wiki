@@ -2,10 +2,10 @@ Week 43
 -----
 September 28, 2020 -- Small Conference Room
 
-| Coordinator | Jesse |
+| Coordinator | ? |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Xiaokai |  |
 |  |  |
  
 
