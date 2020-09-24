@@ -1,3 +1,31 @@
+Week 43
+-----
+September 28, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+ 
+
+September 30, 2020 -- Large Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | [The Atacama Cosmology Telescope: A Catalog of > 4000 Sunyaev-Zel'dovich Galaxy Clusters](https://arxiv.org/abs/2009.11043)  |
+|  |   |
+
+October 1, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+Cancelled due to National Day/Mid-Autumn Festival
+
+
+
 Week 42
 -----
 September 21, 2020 -- Small Conference Room
@@ -9,7 +37,7 @@ September 21, 2020 -- Small Conference Room
 |  |  |
  
 
-September 16, 2020 -- Large Conference Room
+September 23, 2020 -- Large Conference Room
 
 | Coordinator | Jesse |
 | --- | ---|
@@ -17,7 +45,7 @@ September 16, 2020 -- Large Conference Room
 | Min He | [CO observations toward HI-rich Ultra Diffuse Galaxies](https://arxiv.org/abs/2008.11890) |
 | Xiaokai Chen | [Correlations between supermassive black holes and hot gas atmospheres in IllustrisTNG and X-ray observations](https://arxiv.org/pdf/2009.06634.pdf)  |
 
-September 17, 2020 -- Small Conference Room
+September 24, 2020 -- Small Conference Room
 
 | Coordinator | Haojie |
 | --- | ---|
