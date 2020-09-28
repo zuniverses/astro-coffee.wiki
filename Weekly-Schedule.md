@@ -5,7 +5,7 @@ September 28, 2020 -- Small Conference Room
 | Coordinator | ? |
 | --- | ---|
 | speaker | arxiv link |
-| Xiaokai |  |
+| Xiaokai | [The Evolution of the Baryons Associated with Galaxies Averaged over Cosmic Time and Space](https://arxiv.org/pdf/2009.11126.pdf) |
 |  |  |
  
 
