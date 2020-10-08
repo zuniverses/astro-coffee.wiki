@@ -1,3 +1,31 @@
+Week 44
+-----
+October 12, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Ying | [https://arxiv.org/abs/2010.01143](https://arxiv.org/abs/2010.01143)|
+|  |  |
+ 
+
+Octover 14, 2020 -- Large Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+October 15, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
 Week 43
 -----
 September 28, 2020 -- Small Conference Room
