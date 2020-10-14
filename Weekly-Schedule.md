@@ -1,5 +1,14 @@
 Week 44
 -----
+
+October 14, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| Matt | [Stellar splashback: the edge of the intracluster light](https://arxiv.org/abs/2010.02937)|
+|  |  |
+
 October 12, 2020 -- Small Conference Room
 
 | Coordinator | Jesse |
