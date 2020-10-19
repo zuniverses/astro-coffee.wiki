@@ -1,13 +1,32 @@
-Week 44
------
+Week 45
 
-October 14, 2020 -- Small Conference Room
+October 19, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+ 
+October 21, 2020 -- Small Conference Room
 
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Matt | [Stellar splashback: the edge of the intracluster light](https://arxiv.org/abs/2010.02937)|
 |  |  |
+|  |  |
+
+October 22, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+Week 44
+-----
 
 October 12, 2020 -- Small Conference Room
 
@@ -17,14 +36,13 @@ October 12, 2020 -- Small Conference Room
 | Ying | [https://arxiv.org/abs/2010.01143](https://arxiv.org/abs/2010.01143)|
 |  |  |
  
+October 14, 2020 -- Small Conference Room
 
-Octover 14, 2020 -- Large Conference Room
-
-| Coordinator | Jesse |
+| Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
-|  |   |
+| Matt | [Stellar splashback: the edge of the intracluster light](https://arxiv.org/abs/2010.02937)|
+|  |  |
 
 October 15, 2020 -- Small Conference Room
 
