@@ -21,7 +21,7 @@ October 22, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [The impact of halo spin-concentration relation on disc scaling laws](https://arxiv.org/abs/2010.09727) |
 |  |  |
 
 
