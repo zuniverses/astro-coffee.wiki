@@ -1,3 +1,29 @@
+Week 46
+
+October 26, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Antonios | [The specific star formation rate function at different mass scales and quenching: A comparison between cosmological models and SDSS](https://arxiv.org/pdf/2010.08173.pdf)  |
+| Xiaokai | TBD |
+ 
+October 28, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+October 29, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| |   |
+|  |  |
+
 Week 45
 
 October 19, 2020 -- Small Conference Room
