@@ -6,7 +6,7 @@ October 26, 2020 -- Small Conference Room
 | --- | ---|
 | speaker | arxiv link |
 | Antonios | [The specific star formation rate function at different mass scales and quenching: A comparison between cosmological models and SDSS](https://arxiv.org/pdf/2010.08173.pdf)  |
-| Xiaokai | TBD |
+| Xiaokai | [Measuring Cosmological Distances Using Cluster Edges as a StandardRuler](https://arxiv.org/pdf/2010.11324.pdf) |
  
 October 28, 2020 -- Small Conference Room
 
