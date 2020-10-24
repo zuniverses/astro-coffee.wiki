@@ -13,7 +13,7 @@ October 28, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse |  |
 |  |  |
 
 October 29, 2020 -- Small Conference Room
