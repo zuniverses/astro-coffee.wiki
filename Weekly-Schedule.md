@@ -13,7 +13,7 @@ October 28, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Jesse |  |
+| Jesse | [Coordinated Assembly of Galaxy Groups and Clusters in the Illustris TNG Simulation](https://arxiv.org/pdf/2010.04166.pdf) |
 |  |  |
 
 October 29, 2020 -- Small Conference Room
