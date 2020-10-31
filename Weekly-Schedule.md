@@ -1,3 +1,29 @@
+Week 47
+
+November 2, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+November 4, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+November 5, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| |   |
+|  |  |
+
 Week 46
 
 October 26, 2020 -- Small Conference Room
