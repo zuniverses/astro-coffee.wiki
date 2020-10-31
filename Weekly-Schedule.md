@@ -21,7 +21,7 @@ November 5, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| |   |
+| Qingyang | [Environmental dependence of X-ray and optical properties of galaxy clusters](https://arxiv.org/pdf/2010.12671.pdf)   |
 |  |  |
 
 Week 46
