@@ -5,7 +5,7 @@ November 2, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Xiaokai | [Measuring the mass and concentration of dark matter halos from the velocity dispersion profile of their stars](https://arxiv.org/pdf/2010.15123.pdf)  |
 |  |   |
  
 November 4, 2020 -- Small Conference Room
