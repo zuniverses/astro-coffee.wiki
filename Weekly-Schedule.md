@@ -5,7 +5,7 @@ November 9, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Xiaokai | [On the phase-space structure of galaxy clusters from cosmological simulations](https://arxiv.org/pdf/2007.05199.pdf) |
 |  |   |
  
 November 11, 2020 -- Small Conference Room
