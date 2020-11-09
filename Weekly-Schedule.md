@@ -21,7 +21,7 @@ November 12, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 |  |  |
 
 Week 47
