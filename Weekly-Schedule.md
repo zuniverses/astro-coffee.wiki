@@ -21,7 +21,7 @@ November 12, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [The SAMI Galaxy Survey: Stellar Populations of Passive Spiral Galaxies in Different Environments](https://arxiv.org/pdf/2011.03736.pdf) |
 |  |  |
 
 Week 47
