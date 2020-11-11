@@ -13,8 +13,8 @@ November 11, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Yuanye |[The scaling relations and clustering properties of central and
-satellite galaxies] (http://cn.arxiv.org/ftp/arxiv/papers/2011/2011.00014.pdf) |
+| Yuanye | [The scaling relations and clustering properties of central and
+satellite galaxies](https://arxiv.org/pdf/2011.00014.pdf) |
 |  |  |
 
 November 12, 2020 -- Small Conference Room
