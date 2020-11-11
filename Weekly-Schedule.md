@@ -14,7 +14,7 @@ November 11, 2020 -- Small Conference Room
 | --- | ---|
 | speaker | arxiv link |
 | | |
-|  |
+| | |
 
 November 12, 2020 -- Small Conference Room
 
