@@ -22,7 +22,7 @@ November 12, 2020 -- Small Conference Room
 | --- | ---|
 | speaker | arxiv link |
 | Qi'an | [The SAMI Galaxy Survey: Stellar Populations of Passive Spiral Galaxies in Different Environments](https://arxiv.org/pdf/2011.03736.pdf) |
-| Yuanye | [The scaling relations and clustering properties of central andsatellite galaxies](https://arxiv.org/pdf/2011.00014.pdf) |
+| Yuanye | [Evolution of the chemical enrichment and the Mass-Metallicity relation in CALIFA galaxies](https://arxiv.org/pdf/2011.01229v1.pdf) |
 |  |  |
 
 Week 47
