@@ -1,3 +1,30 @@
+Week 49
+
+November 16, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+November 18, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | |
+| | |
+
+November 19, 2020 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|   |  |
+|  |  |
+
 Week 48
 
 November 9, 2020 -- Small Conference Room
