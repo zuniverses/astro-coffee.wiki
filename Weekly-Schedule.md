@@ -5,7 +5,7 @@ November 16, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Jesse | [Stellar mass - halo mass relation for the brightest central galaxiesof X-ray clusters sincez∼0.65](https://arxiv.org/pdf/1908.01559.pdf)  |
 |  |   |
  
 November 18, 2020 -- Small Conference Room
@@ -13,7 +13,7 @@ November 18, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Jesse | |
+| | |
 | | |
 
 November 19, 2020 -- Small Conference Room
