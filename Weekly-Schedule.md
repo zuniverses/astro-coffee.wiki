@@ -21,9 +21,9 @@ November 19, 2020 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Zhiwei | [Spectroscopic Quantification of Projection Effects in the SDSS redMaPPer Galaxy Cluster Catalog](https://arxiv.org/pdf/2011.07070.pdf) |
 |   |  |
-|  |  |
+
 
 Week 48
 
