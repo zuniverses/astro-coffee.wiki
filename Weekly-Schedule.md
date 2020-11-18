@@ -1,3 +1,13 @@
+Week 50
+
+November 18, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Matt | [First detection of stacked X-ray emission from cosmic web filaments](https://arxiv.org/abs/2011.05343)  |
+|  |   |
+
 Week 49
 
 November 16, 2020 -- Small Conference Room
