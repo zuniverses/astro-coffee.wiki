@@ -1,4 +1,6 @@
 Week 50
+
+
 November 23, 2020 -- Small Conference Room
 
 | Coordinator | Jesse |
