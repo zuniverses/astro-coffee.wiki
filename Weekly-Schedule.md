@@ -1,12 +1,30 @@
 Week 50
-
-November 18, 2020 -- Small Conference Room
+November 23, 2020 -- Small Conference Room
 
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Matt | [First detection of stacked X-ray emission from cosmic web filaments](https://arxiv.org/abs/2011.05343)  |
 |  |   |
+|  |   |
+ 
+November 25, 2020 -- Small Conference Room
+
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+
+November 26, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|   |  |
+|   |  |
+
 
 Week 49
 
@@ -20,15 +38,17 @@ November 16, 2020 -- Small Conference Room
  
 November 18, 2020 -- Small Conference Room
 
-| Coordinator | Haojie |
+
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| | |
-| | |
+| Matt | [First detection of stacked X-ray emission from cosmic web filaments](https://arxiv.org/abs/2011.05343)  |
+|  |   |
+
 
 November 19, 2020 -- Small Conference Room
 
-| Coordinator | Haojie |
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
 | Zhiwei | [Spectroscopic Quantification of Projection Effects in the SDSS redMaPPer Galaxy Cluster Catalog](https://arxiv.org/pdf/2011.07070.pdf) |
