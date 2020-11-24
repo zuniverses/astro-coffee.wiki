@@ -6,7 +6,7 @@ November 23, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Jesse | [RELICS-DP7: Spectroscopic Confirmation of a Dichromatic Primeval Galaxy at z ~ 7](https://arxiv.org/abs/2011.08857)  |
 |  |   |
  
 November 25, 2020 -- Small Conference Room
@@ -24,8 +24,8 @@ November 26, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|   |  |
-|   |  |
+| Xiaokai |  |
+|  |  |
 
 
 Week 49
