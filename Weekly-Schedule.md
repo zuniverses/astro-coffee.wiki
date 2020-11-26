@@ -24,7 +24,7 @@ November 26, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Xiaokai |  |
+| Xiaokai | [Estimation of the Galaxy Quenching Rate in the Illustris Simulation](https://arxiv.org/pdf/2011.09672.pdf) |
 |  |  |
 
 
