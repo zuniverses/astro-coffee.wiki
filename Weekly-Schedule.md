@@ -1,3 +1,34 @@
+Week 51
+
+
+November 30, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+December 2, 2020 -- Small Conference Room
+
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+
+
+December 3, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
 Week 50
 
 
@@ -17,6 +48,7 @@ November 25, 2020 -- Small Conference Room
 | speaker | arxiv link |
 |  |   |
 |  |   |
+
 
 
 November 26, 2020 -- Small Conference Room
