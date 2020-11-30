@@ -15,7 +15,7 @@ December 2, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Matt |   |
+| Matt | [The physical origins of low-mass spin bias](https://arxiv.org/pdf/2007.10366.pdf)  |
 |  |   |
 
 
