@@ -15,7 +15,7 @@ December 2, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Matt |   |
 |  |   |
 
 
