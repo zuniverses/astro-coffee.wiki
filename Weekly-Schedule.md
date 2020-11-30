@@ -25,7 +25,7 @@ December 3, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 |  |  |
 
 
