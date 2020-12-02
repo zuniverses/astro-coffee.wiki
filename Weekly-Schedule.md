@@ -25,7 +25,7 @@ December 3, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [Ancient Very Metal-Poor Stars Associated With the Galactic Disk in the H3 Survey](https://arxiv.org/pdf/2012.00036.pdf) |
 |  |  |
 
 
