@@ -26,7 +26,7 @@ December 3, 2020 -- Small Conference Room
 | --- | ---|
 | speaker | arxiv link |
 | Qi'an | [Ancient Very Metal-Poor Stars Associated With the Galactic Disk in the H3 Survey](https://arxiv.org/pdf/2012.00036.pdf) |
-|  |  |
+| Xiaokai | [Star formation histories of massive red spiral galaxies in the local universe](https://arxiv.org/pdf/2011.13749.pdf) |
 
 
 Week 50
