@@ -1,3 +1,33 @@
+Week 52
+
+
+December 7, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+December 9, 2020 -- 6th floor
+
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+ Emmet Golden-Marx | [The High-Redshift Clusters Occupied by Bent Radio AGN (COBRA) Survey: Radio Source Properties](https://arxiv.org/abs/2011.12313)  |
+|  |   |
+--Thursday's AstroCoffee will be done entirely on Tencent video, since Emmet is currently in the US.  
+
+
+December 3, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+
+
 Week 51
 
 
