@@ -9,7 +9,16 @@ December 7, 2020 -- Small Conference Room
 |  |   |
 |  |   |
  
-December 9, 2020 -- 6th floor
+
+December 9, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+
+
+December 10, 2020 -- 6th floor
 
 
 | Coordinator | Jesse |
@@ -19,13 +28,6 @@ December 9, 2020 -- 6th floor
 |  |   |
 --Thursday's AstroCoffee will be done entirely on Tencent video, since Emmet is currently in the US.  
 
-
-December 3, 2020 -- Small Conference Room
-
-| Coordinator | Jesse |
-| --- | ---|
-| speaker | arxiv link |
-|  |   |
 
 
 Week 51
