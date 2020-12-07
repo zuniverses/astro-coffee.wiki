@@ -6,7 +6,7 @@ December 7, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Jesse | [The mass-size relation of galaxy clusters](https://arxiv.org/abs/2012.01336)  |
 |  |   |
  
 
