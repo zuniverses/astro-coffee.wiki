@@ -15,7 +15,7 @@ December 9, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Xiaokai | [The ThreeHundred: the structure and properties of cosmic filaments in the outskirts of galaxy clusters](https://arxiv.org/pdf/2012.02850.pdf) |
 
 
 December 10, 2020 -- 6th floor
