@@ -1,3 +1,33 @@
+Week 53
+
+
+December 14, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+
+December 16, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+December 17, 2020 -- 6th floor
+
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+
+
+
 Week 52
 
 
