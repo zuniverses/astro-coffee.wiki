@@ -15,7 +15,7 @@ December 16, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | -- | -- |
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [The Fundamental Plane of Massive Quiescent Galaxies at z~2](https://arxiv.org/pdf/2012.05935.pdf) |
 |  |  |
 
 December 17, 2020 -- 6th floor
