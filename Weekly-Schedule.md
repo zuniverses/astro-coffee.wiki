@@ -24,7 +24,7 @@ December 17, 2020 -- 6th floor
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Xiaokai | [Determining star-formation rates in Active Galactic Nuclei hosts via stellarpopulation synthesis](https://arxiv.org/pdf/2012.08472.pdf) |
 |  |   |
 
 
