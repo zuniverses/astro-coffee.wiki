@@ -18,7 +18,7 @@ December 23, 2020 -- Small Conference Room
 |  |  |
 |  |  |
 
-December 17, 2020 -- 6th floor
+December 24, 2020 -- 6th floor
 
 
 | Coordinator | Jesse |
