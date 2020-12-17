@@ -1,3 +1,34 @@
+Week 54
+
+
+December 21, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+
+December 23, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| -- | -- |
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+December 17, 2020 -- 6th floor
+
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Ying | [Does Concentration Drive the Scatter in the Stellar-to-Halo Mass Relation of Galaxy Clusters](https://ui.adsabs.harvard.edu/abs/2020arXiv201208629Z/abstract) |
+|  |   |
+
+
+
 Week 53
 
 
