@@ -6,7 +6,7 @@ December 21, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Jesse |   |
 |  |   |
  
 
@@ -15,7 +15,7 @@ December 23, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | -- | -- |
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 |  |  |
 
 December 24, 2020 -- 6th floor
