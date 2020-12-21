@@ -6,7 +6,7 @@ December 21, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Jesse |   |
+| Jesse |  [Observational Evidence for Enhanced Black Hole Accretion in Giant Elliptical Galaxies](https://arxiv.org/abs/2012.09168) |
 |  |   |
  
 
