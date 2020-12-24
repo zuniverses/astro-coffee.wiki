@@ -15,7 +15,7 @@ December 23, 2020 -- Small Conference Room
 | Coordinator | Jesse |
 | -- | -- |
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [Barred Galaxies in the Illustris TNG Simulation](https://arxiv.org/abs/2009.06895) |
 |  |  |
 
 December 24, 2020 -- 6th floor
@@ -25,7 +25,7 @@ December 24, 2020 -- 6th floor
 | --- | ---|
 | speaker | arxiv link |
 | Ying | [Does Concentration Drive the Scatter in the Stellar-to-Halo Mass Relation of Galaxy Clusters](https://ui.adsabs.harvard.edu/abs/2020arXiv201208629Z/abstract) |
-|  |   |
+| Ying | [The KMOS3D Survey: Investigating the Origin of the Elevated Electron Densities in Star-Forming Galaxies at 1≲z≲3](https://arxiv.org/abs/2012.10445)  |
 
 
 
