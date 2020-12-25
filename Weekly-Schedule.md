@@ -1,3 +1,35 @@
+Week 55
+
+
+December 28, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+
+December 30, 2020 -- Small Conference Room
+
+| Coordinator | Jesse |
+| -- | -- |
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+December 24, 2020 -- 6th floor
+
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+
+
 Week 54
 
 
