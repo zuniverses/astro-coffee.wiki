@@ -10,18 +10,17 @@ December 28, 2020 -- Small Conference Room
 |  |   |
  
 
-December 30, 2020 -- Small Conference Room
-
+December 30, 2020 -- 6th floor
 | Coordinator | Jesse |
 | -- | -- |
 | speaker | arxiv link |
 |  |  |
 |  |  |
 
-December 24, 2020 -- 6th floor
+December 31, 2020 -- Small Conference Room
 
 
-| Coordinator | Jesse |
+| Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
 |  |  |
