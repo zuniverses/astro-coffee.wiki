@@ -14,7 +14,7 @@ January 6, 2021 -- 6th floor
 | Coordinator | Jesse |
 | -- | -- |
 | speaker | arxiv link |
-|  |  |
+| Haojie | [An Extended Halo-based Group/Cluster finder: application to the DESI legacy imaging surveys DR8](https://arxiv.org/abs/2012.14998) |
 |  |  |
 
 January 7, 2021 -- Small Conference Room
