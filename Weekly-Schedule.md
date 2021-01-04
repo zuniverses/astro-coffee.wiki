@@ -1,7 +1,7 @@
 Week 55
 
 
-December 28, 2020 -- Small Conference Room
+January 4, 2021 -- Small Conference Room
 
 | Coordinator | Jesse |
 | --- | ---|
@@ -10,14 +10,14 @@ December 28, 2020 -- Small Conference Room
 |  |   |
  
 
-December 30, 2020 -- 6th floor
+January 6, 2021 -- 6th floor
 | Coordinator | Jesse |
 | -- | -- |
 | speaker | arxiv link |
 |  |  |
 |  |  |
 
-December 31, 2020 -- Small Conference Room
+January 7, 2021 -- Small Conference Room
 
 
 | Coordinator | Haojie |
