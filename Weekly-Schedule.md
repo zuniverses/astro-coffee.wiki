@@ -1,3 +1,33 @@
+Week 56
+
+
+January 11, 2021 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | [The Growth of Intracluster Light in XCS-HSC Galaxy Clusters from 0.1<z<0.5](https://ui.adsabs.harvard.edu/abs/2021arXiv210101644F/abstract) |
+|  |   |
+ 
+
+January 13, 2021 -- 6th floor
+| Coordinator | Jesse |
+| -- | -- |
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+January 14, 2021 -- Small Conference Room
+
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| Qi'an |  |
+|  |  |
+
+
+
 Week 55
 
 
