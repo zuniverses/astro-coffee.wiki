@@ -23,7 +23,7 @@ January 14, 2021 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [Green valley galaxies in the cosmic web: internal versus environmental quenching](https://arxiv.org/abs/2101.02564) |
 |  |  |
 
 
