@@ -1,3 +1,32 @@
+Week 57
+
+
+January 18, 2021 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |   |
+|  |   |
+ 
+
+January 20, 2021 -- 6th floor
+| Coordinator | Jesse |
+| -- | -- |
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+January 21, 2021 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+
 Week 56
 
 
@@ -14,7 +43,7 @@ January 13, 2021 -- 6th floor
 | Coordinator | Jesse |
 | -- | -- |
 | speaker | arxiv link |
-|  |  |
+| Haojie | [EDGE: Two routes to dark matter core formation in ultra-faint dwarfs](https://arxiv.org/pdf/2101.02688.pdf) |
 |  |  |
 
 January 14, 2021 -- Small Conference Room
