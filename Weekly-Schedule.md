@@ -22,7 +22,7 @@ January 21, 2021 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Xiaokai | [The Evolution of the Luminosity Function for Luminous Compact Blue Galaxies to z=1](https://arxiv.org/pdf/2101.05342v1.pdf)|
 |  |  |
 
 
