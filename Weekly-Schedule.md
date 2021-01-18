@@ -6,7 +6,7 @@ January 18, 2021 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Jesse | [Observational Measures of Halo Properties Beyond Mass](https://arxiv.org/abs/2101.05280)  |
 |  |   |
  
 
