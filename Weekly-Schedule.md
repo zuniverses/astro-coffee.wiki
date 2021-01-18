@@ -1,13 +1,5 @@
 Week 57
 
-January 20, 2021
-| Coordinator | Jesse |
-| --- | ---|
-| speaker | arxiv link |
-| Matt | [The shape and connectivity of groups and clusters: Impact of dynamical state and accretion history](https://arxiv.org/abs/2101.04686)  |
-|  |   |
-
-
 January 18, 2021 -- Small Conference Room
 
 | Coordinator | Jesse |
@@ -17,12 +9,13 @@ January 18, 2021 -- Small Conference Room
 |  |   |
  
 
-January 20, 2021 -- 6th floor
+January 20, 2021
 | Coordinator | Jesse |
-| -- | -- |
+| --- | ---|
 | speaker | arxiv link |
-|  |  |
-|  |  |
+| Matt | [The shape and connectivity of groups and clusters: Impact of dynamical state and accretion history](https://arxiv.org/abs/2101.04686)  |
+|  |   |
+
 
 January 21, 2021 -- Small Conference Room
 
