@@ -1,3 +1,30 @@
+Week 58
+
+January 25, 2021 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Haojie | [Multi-wavelenth mock galaxy catalogs of the low-redshift Universe](https://arxiv.org/abs/2101.02717)  |
+|  |   |
+ 
+
+January 27, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| xxx | [xxx](https://arxiv.org/abs/xxx)  |
+|  |   |
+
+January 28, 2021 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| xxx | [xxx]|
+|  |  |
+
+
 Week 57
 
 January 18, 2021 -- Small Conference Room
