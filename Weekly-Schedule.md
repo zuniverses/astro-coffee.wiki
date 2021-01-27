@@ -13,7 +13,7 @@ January 27, 2021
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| xxx | [xxx](https://arxiv.org/abs/xxx)  |
+| Jesse | [The buildup of the intracluster light of Abell 85 as seen by Subaru's Hyper Suprime-Cam](https://arxiv.org/abs/2101.08290)  |
 |  |   |
 
 January 28, 2021 -- Small Conference Room
