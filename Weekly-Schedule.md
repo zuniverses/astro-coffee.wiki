@@ -1,3 +1,13 @@
+Week 59
+
+March 1, 2021 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Matt | [Three-Dimensional Reconstruction of Weak Lensing Mass Maps with a Sparsity Prior. I. Cluster Detection](https://arxiv.org/pdf/2102.09707.pdf)  |
+|  |   |
+
 Week 58
 
 January 25, 2021 -- Small Conference Room
