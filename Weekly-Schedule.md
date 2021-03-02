@@ -12,7 +12,7 @@ March 3, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-|  |   |
+| Jesse | (An Improved and Physically-Motivated Scheme for Matching Galaxies with Dark Matter Halos)[https://arxiv.org/pdf/2102.13122.pdf]  |
 |  |   |
 
 March 4, 2021 -- Small Conference Room
