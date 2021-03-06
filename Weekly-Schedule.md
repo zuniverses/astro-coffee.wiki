@@ -7,6 +7,23 @@ March 8, 2021 -- Small Conference Room
 | speaker | arxiv link |
 | Zhaozhou | [The tidal evolution of dark matter substructure -- II. The impact of artificial disruption on subhalo mass functions and radial profiles](https://arxiv.org/pdf/2103.01227.pdf) |
 
+March 10, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+March 11, 2021 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+
 Week 59
 
 March 1, 2021 -- Small Conference Room
