@@ -1,3 +1,27 @@
+Week 61
+
+March 15, 2021 -- Small Conference Room
+
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+
+March 17, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+March 18, 2021 -- Small Conference Room
+
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+
+
 Week 60
 
 March 8, 2021 -- Small Conference Room
