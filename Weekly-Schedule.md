@@ -19,9 +19,7 @@ March 11, 2021 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
-|  |  |
-
+| Xiaokai | [The nature and origins of the low surface brightness outskirts of massive, central galaxies in Subaru HSC](https://arxiv.org/abs/2102.02241) |
 
 
 Week 59
