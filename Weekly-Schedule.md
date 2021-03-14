@@ -5,7 +5,7 @@ March 15, 2021 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 
 March 17, 2021
 | Coordinator | Matt |
