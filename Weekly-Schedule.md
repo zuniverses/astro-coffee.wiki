@@ -5,7 +5,7 @@ March 15, 2021 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [Galaxy Zoo DECaLS: Detailed Visual Morphology Measurements from Volunteers and Deep Learning for 314,000 Galaxies](https://arxiv.org/abs/2102.08414) |
 
 March 17, 2021
 | Coordinator | Matt |
