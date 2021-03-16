@@ -19,7 +19,8 @@ March 18, 2021 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Yuanye | [Explaining the scatter in the galaxy mass-metallicity relation with gas flows] 
+(https://arxiv.org/abs/2101.11021)|
 
 
 Week 60
