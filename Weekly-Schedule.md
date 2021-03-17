@@ -11,7 +11,7 @@ March 17, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [On the assembly history of massive galaxies.A pilot project with VEGAS deep imaging and M3G integral field spectroscopy.](https://arxiv.org/pdf/2103.07478.pdf) |
 |  |  |
 
 March 18, 2021 -- Small Conference Room
