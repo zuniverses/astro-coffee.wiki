@@ -5,7 +5,7 @@ March 22, 2021 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [Dynamical evidence for a morphology-dependent relation betweenthe stellar and halo masses of galaxies](https://arxiv.org/pdf/2102.11282.pdf) |
 
 March 24, 2021
 | Coordinator | Matt |
