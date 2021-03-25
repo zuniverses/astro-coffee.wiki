@@ -5,8 +5,7 @@ March 25, 2021 -- Small Conference Room
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Matt | [Evolution of Splashback Boundaries and Gaseous Outskirts: Insights from
-Mergers of Self-similar Galaxy Clusters](https://arxiv.org/pdf/2103.03850.pdf) |
+| Matt | [Evolution of Splashback Boundaries and Gaseous Outskirts: Insights from Mergers of Self-similar Galaxy Clusters](https://arxiv.org/pdf/2103.03850.pdf) |
 
 March 22, 2021 -- Small Conference Room
 
