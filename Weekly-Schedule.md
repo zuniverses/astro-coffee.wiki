@@ -1,3 +1,26 @@
+Week 64
+
+April 4, 2021 -- Small Conference Room
+| Coordinator | Jesse |
+| --- | ---|
+-- Cancelled due to Qing Ming holiday
+
+April 7, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+April 8, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+
 Week 63
 
 March 29, 2021 -- Small Conference Room
