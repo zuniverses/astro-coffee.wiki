@@ -1,21 +1,23 @@
 Week 64
 
+April 4, 2021 -- Small Conference Room
+| Coordinator | Jesse |
+| --- | ---|
+-- Cancelled due to Qing Ming holiday
+
+
 April 7, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
 | Matt | [Calibration of bias and scatter involved in cluster mass measurements using optical weak gravitational lensing](https://arxiv.org/pdf/2103.16212.pdf) |
 
-April 4, 2021 -- Small Conference Room
-| Coordinator | Jesse |
-| --- | ---|
--- Cancelled due to Qing Ming holiday
 
 April 8, 2021
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 |  |  |
 
 
