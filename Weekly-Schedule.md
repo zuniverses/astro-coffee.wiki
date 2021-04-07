@@ -17,7 +17,7 @@ April 8, 2021
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [The MOSDEF-LRIS Survey: Probing ISM/CGM Structure of Star-Forming Galaxies at z~2 Using Rest-UV Spectroscopy](https://arxiv.org/abs/2103.15824v1) |
 |  |  |
 
 
