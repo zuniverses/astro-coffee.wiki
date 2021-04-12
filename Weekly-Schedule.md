@@ -1,3 +1,25 @@
+Week 65
+
+April 12, 2021 -- Small Conference Room
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | [Core Mass Estimates in Strong Lensing Galaxy Clusters:  a Comparison Between Masses Obtained from DetailedLens Models, Single-Halo Lens Models, and Einstein Radii](https://arxiv.org/pdf/2104.03883.pdf) |
+
+April 14, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+April 15, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
 Week 64
 
 April 4, 2021 -- Small Conference Room
