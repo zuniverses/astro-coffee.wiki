@@ -17,7 +17,7 @@ April 15, 2021
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [TheM∗−Mhalo relation at 0.08< z <1.53 in COSMOS: the role of AGN radio-mode feedback](https://arxiv.org/pdf/2104.04288.pdf) |
 |  |  |
 
 Week 64
