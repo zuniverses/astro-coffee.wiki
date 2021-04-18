@@ -1,5 +1,28 @@
 Week 65
 
+April 19, 2021 -- Small Conference Room
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+
+April 21, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+April 22, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+Week 65
+
 April 12, 2021 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
