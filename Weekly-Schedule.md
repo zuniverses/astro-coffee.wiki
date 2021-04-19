@@ -4,7 +4,7 @@ April 19, 2021 -- Small Conference Room
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Jesse | [BRIGHTEST CLUSTER GALAXIES AND INTRA-CLUSTER LIGHT: THEIR MASS DISTRIBUTION IN THEINNERMOST REGIONS OF GROUPS AND CLUSTERS](https://arxiv.org/pdf/2104.05913.pdf) |
 
 April 21, 2021
 | Coordinator | Matt |
