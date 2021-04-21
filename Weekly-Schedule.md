@@ -7,10 +7,10 @@ April 19, 2021 -- Small Conference Room
 | Jesse | [BRIGHTEST CLUSTER GALAXIES AND INTRA-CLUSTER LIGHT: THEIR MASS DISTRIBUTION IN THEINNERMOST REGIONS OF GROUPS AND CLUSTERS](https://arxiv.org/pdf/2104.05913.pdf) |
 
 April 21, 2021
-| Coordinator | Matt |
+| Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Ying | [Kinematics of MgII Absorbers from the Redshift-space Distortion Around Massive Quiescent Galaxies](https://arxiv.org/pdf/2104.09527.pdf) |
 |  |  |
 
 April 22, 2021
