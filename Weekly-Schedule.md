@@ -7,7 +7,7 @@ April 26, 2021
 |Xiaokai | [Catch Me if You Can: Biased Distribution of Lyα-emitting Galaxies according to the ViewingDirection](https://arxiv.org/pdf/2104.10580v1.pdf)|
 
 April 28, 2021
-| Coordinator | Jesse |
+| Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
 |  |  |
