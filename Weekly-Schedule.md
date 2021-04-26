@@ -1,4 +1,27 @@
-Week 65
+Week 67
+
+April 26, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|Xiaokai | [Catch Me if You Can: Biased Distribution of Lyα-emitting Galaxies according to the ViewingDirection](https://arxiv.org/pdf/2104.10580v1.pdf)|
+
+April 28, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+April 29, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
+Week 66
 
 April 19, 2021 -- Small Conference Room
 | Coordinator | Jesse |
@@ -19,12 +42,6 @@ April 22, 2021
 | speaker | arxiv link |
 |  |  |
 |  |  |
-
-April 26, 2021
-| Coordinator |  |
-| --- | ---|
-| speaker | arxiv link |
-|Xiaokai | [Catch Me if You Can: Biased Distribution of Lyα-emitting Galaxies according to the ViewingDirection](https://arxiv.org/pdf/2104.10580v1.pdf)|
 
 Week 65
 
