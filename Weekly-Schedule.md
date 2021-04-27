@@ -10,14 +10,14 @@ April 28, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Qi'an |  |
 |  |  |
 
 April 29, 2021
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Zhiwei |  |
 |  |  |
 
 
