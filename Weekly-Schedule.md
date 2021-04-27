@@ -10,7 +10,7 @@ April 28, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [On the Correlation Between Atomic Gas and Bars in Galaxies](https://arxiv.org/abs/2104.12317) |
 |  |  |
 
 April 29, 2021
