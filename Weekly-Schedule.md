@@ -17,7 +17,7 @@ April 29, 2021
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Zhiwei |  |
+| Zhiwei | [Towards 1% accurate galaxy cluster masses: Including baryons in weak-lensing mass inference](https://arxiv.org/abs/2104.06925) |
 |  |  |
 
 
