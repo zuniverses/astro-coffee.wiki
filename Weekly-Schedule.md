@@ -1,3 +1,26 @@
+Week 68
+
+May 3, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+May 5, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+May 6, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+| Zhiwei | [Towards 1% accurate galaxy cluster masses: Including baryons in weak-lensing mass inference](https://arxiv.org/abs/2104.06925) |
+|  |  |
+
 Week 67
 
 April 26, 2021
@@ -17,8 +40,7 @@ April 29, 2021
 | Coordinator | Haojie |
 | --- | ---|
 | speaker | arxiv link |
-| Zhiwei | [Towards 1% accurate galaxy cluster masses: Including baryons in weak-lensing mass inference](https://arxiv.org/abs/2104.06925) |
-|  |  |
+Cancelled due to a Colloquium
 
 
 Week 66
