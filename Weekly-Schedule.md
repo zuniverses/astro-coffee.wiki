@@ -1,3 +1,27 @@
+Week 69
+
+May 10, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse | [Spectroscopic Confirmation of two Extremely Massive Protoclusters BOSS1244 and BOSS1542 at z=2.24](https://arxiv.org/pdf/2105.02248.pdf) |
+|  |  |
+
+May 12, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+May 13, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
 Week 68
 
 May 3, 2021
