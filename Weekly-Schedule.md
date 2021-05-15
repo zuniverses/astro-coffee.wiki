@@ -1,3 +1,27 @@
+Week 70
+
+May 17, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+May 19, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+May 20, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+
 Week 69
 
 May 10, 2021
