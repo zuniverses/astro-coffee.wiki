@@ -11,7 +11,7 @@ May 19, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-| Matt | [The cosmological dependence of halo and galaxy assembly bias] (https://arxiv.org/pdf/2105.05854.pdf) |
+| Matt | [The cosmological dependence of halo and galaxy assembly bias](https://arxiv.org/pdf/2105.05854.pdf) |
 |  |  |
 
 May 20, 2021
