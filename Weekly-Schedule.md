@@ -11,7 +11,7 @@ May 26, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-|  |  |
+| Matt | [COSMIC VELOCITY FIELD RECONSTRUCTION USING AI](https://arxiv.org/pdf/2105.09450.pdf) |
 |  |  |
 
 May 27, 2021
