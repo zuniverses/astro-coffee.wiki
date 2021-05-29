@@ -1,3 +1,26 @@
+Week 72
+
+May 31, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+| Qi'an |  |
+|  |  |
+
+June 2, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+| Jesse |  |
+|  |  |
+
+June 3, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
 Week 71
 
 May 24, 2021
