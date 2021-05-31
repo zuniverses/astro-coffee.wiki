@@ -4,14 +4,14 @@ May 31, 2021
 | Coordinator | Jesse |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Jesse | [The size function of massive satellites from the 𝑅𝑒-𝑅ℎand𝑀𝑠𝑡𝑎𝑟-𝑀ℎrelations: constraining the role of environment.](https://arxiv.org/pdf/2105.13363.pdf) |
 |  |  |
 
 June 2, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-| Jesse |  |
+| Qi'an |  |
 |  |  |
 
 June 3, 2021
