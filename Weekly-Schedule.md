@@ -11,7 +11,7 @@ June 2, 2021
 | Coordinator | Matt |
 | --- | ---|
 | speaker | arxiv link |
-| Qi'an |  |
+| Qi'an | [The Imprint of Cosmic Web Quenching on Central Galaxies](https://arxiv.org/pdf/2105.13368.pdf) |
 |  |  |
 
 June 3, 2021
