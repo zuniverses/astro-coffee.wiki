@@ -1,3 +1,27 @@
+Week 73
+
+June 7, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+June 9, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+| Zhiwei | [A universal relation between the properties of supermassive black holes,
+galaxies, and dark matter halos](https://arxiv.org/pdf/2105.10508.pdf) |
+|  |  |
+
+June 10, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
 Week 72
 
 May 31, 2021
