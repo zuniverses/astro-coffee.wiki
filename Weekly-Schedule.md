@@ -1,3 +1,27 @@
+Week 74
+
+June 14, 2021
+| Coordinator | Jesse |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
+June 16, 2021
+| Coordinator | Matt |
+| --- | ---|
+| speaker | arxiv link |
+| Matt | [Possible observational evidence that cosmic filaments
+spin](https://arxiv.org/pdf/2106.05989.pdf) |
+|  |  |
+
+June 17, 2021
+| Coordinator | Haojie |
+| --- | ---|
+| speaker | arxiv link |
+|  |  |
+|  |  |
+
 Week 73
 
 June 7, 2021
